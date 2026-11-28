@@ -128,19 +128,20 @@ python scripts/recordFilter.py
 1. Open **Task Scheduler** and click **Create Task**.
 2. **General:** name it `Update Records` and select **Run only when user is logged on**.
 3. **Triggers:** New → **Daily** at **12:00 AM**, check **Repeat task every** and type `12 hours`, for a duration of **Indefinitely**.
-4. **Actions:** New → **Start a program** → browse to `update_records.bat` in the repo root.
+4. **Actions:** New → **Start a program** → browse to `update_records.bat` in the scripts folder.
 5. **Settings:** check **Run task as soon as possible after a scheduled start is missed**.
 6. Click **OK**, then right-click the task → **Run** to test it.
 
 ## Roadmap
 - [x] Set up the basics of the GitHub repository. This includes the README.md file, the Eisenhower Matrix, and the system design diagram.
 - [x] Connect the Pointercrate API to a Python script. Ensure that you don't run into API errors.
-- [x] 3. Finally, send the API call results to a .json file.
-- [x] 4. Display the results of a single level with React.
+- [x] Finally, send the API call results to a .json file.
+- [x] Display the results of a single level with React.
 - [x] Once one level's results are displayed, ensure that you can load other levels' results on different pages through React Router.
 - [x] Build the death % distribution map for each level using D3.js
-- [x] Custom coloring based on how often players die to a certain % in a level in comparison to other % s.
-- []  Cron job to keep updating the page with new records that meet the minimum % requirement, but aren't completion records, and to add new levels and their data if they enter the top 150. (Replaced with Windows Task Scheduler)
+- [x] Custom coloring based on how often players die to a certain % in a level in comparison to other % s (Scheduled Feature).
+- [ ] Navigation between level pages
+- [ ] Cron job to keep updating the page with new records that meet the minimum % requirement, but aren't completion records, and to add new levels and their data if they enter the top 150. (Replaced with Windows Task Scheduler)
 - [x] Host on Vercel
 
 **MVP**:
@@ -150,7 +151,11 @@ At minimum, the project must:
 3) Display that file's data for a single level in a React app built with Vite.
 
 ## LINKS
-Eisenhower Matrix: https://docs.google.com/document/d/1Af2WJiBBujM8FoQLbVodeT3RNRVhIqfdiU_j_KqRys4/edit?usp=sharing
-System Design: https://canva.link/ng76av75qupahyh
-Vercel: https://chokepoint-detector.vercel.app/
-Demo: 
+**Eisenhower Matrix**: https://docs.google.com/document/d/1Af2WJiBBujM8FoQLbVodeT3RNRVhIqfdiU_j_KqRys4/edit?usp=sharing
+
+**System Design**: https://canva.link/ng76av75qupahyh
+
+**Vercel**: https://chokepoint-detector.vercel.app/
+
+## Demo: 
+https://youtu.be/TOt5Pd5OfVk

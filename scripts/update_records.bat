@@ -1,5 +1,5 @@
 @echo off
-cd /d "%~dp0"
+cd /d "%~dp0.."
 
 REM only update on main 
 for /f %%b in ('git rev-parse --abbrev-ref HEAD') do set BRANCH=%%b

@@ -10204,6 +10204,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[SR53] icey",
+    "progress": 86
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "[SGD] CookieIsMine",
     "progress": 84
   },
@@ -11029,14 +11037,6 @@
     "position": 42,
     "requirement": 75,
     "player": "JPlonk_",
-    "progress": 75
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
-    "player": "[SR53] icey",
     "progress": 75
   },
   {
@@ -29764,6 +29764,14 @@
     "demon": "Saul Goodman",
     "position": 81,
     "requirement": 70,
+    "player": "[HOLA] DeividG",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 81,
+    "requirement": 70,
     "player": "UltravioletRS",
     "progress": 100
   },
@@ -30884,6 +30892,14 @@
     "demon": "Gaggatrondra",
     "position": 84,
     "requirement": 68,
+    "player": "Pux",
+    "progress": 100
+  },
+  {
+    "demon_id": 615,
+    "demon": "Gaggatrondra",
+    "position": 84,
+    "requirement": 68,
     "player": "Shub",
     "progress": 88
   },
@@ -30918,14 +30934,6 @@
     "requirement": 68,
     "player": "Hunterski007",
     "progress": 74
-  },
-  {
-    "demon_id": 615,
-    "demon": "Gaggatrondra",
-    "position": 84,
-    "requirement": 68,
-    "player": "Pux",
-    "progress": 73
   },
   {
     "demon_id": 615,
@@ -34220,6 +34228,22 @@
     "demon": "Edge of Destiny",
     "position": 86,
     "requirement": 73,
+    "player": "file",
+    "progress": 100
+  },
+  {
+    "demon_id": 485,
+    "demon": "Edge of Destiny",
+    "position": 86,
+    "requirement": 73,
+    "player": "[HOLA] Jonete2",
+    "progress": 100
+  },
+  {
+    "demon_id": 485,
+    "demon": "Edge of Destiny",
+    "position": 86,
+    "requirement": 73,
     "player": "Quantium",
     "progress": 92
   },
@@ -34254,14 +34278,6 @@
     "requirement": 73,
     "player": "Mac Chunky",
     "progress": 83
-  },
-  {
-    "demon_id": 485,
-    "demon": "Edge of Destiny",
-    "position": 86,
-    "requirement": 73,
-    "player": "file",
-    "progress": 82
   },
   {
     "demon_id": 485,
