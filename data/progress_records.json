@@ -356,6 +356,14 @@
     "demon": "Silent clubstep",
     "position": 18,
     "requirement": 63,
+    "player": "Sameh.444",
+    "progress": 76
+  },
+  {
+    "demon_id": 428,
+    "demon": "Silent clubstep",
+    "position": 18,
+    "requirement": 63,
     "player": "[RENT] Snale Lorde",
     "progress": 75
   },
@@ -398,14 +406,6 @@
     "requirement": 63,
     "player": "[FLEUR] DraxitIII",
     "progress": 67
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 18,
-    "requirement": 63,
-    "player": "Sameh.444",
-    "progress": 66
   },
   {
     "demon_id": 428,
@@ -469,6 +469,14 @@
     "position": 18,
     "requirement": 63,
     "player": "[BUDDY] Ellie",
+    "progress": 65
+  },
+  {
+    "demon_id": 428,
+    "demon": "Silent clubstep",
+    "position": 18,
+    "requirement": 63,
+    "player": "Notar",
     "progress": 65
   },
   {
@@ -1597,14 +1605,6 @@
     "position": 42,
     "requirement": 75,
     "player": "ramxs",
-    "progress": 93
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
-    "player": "ninfisgoat",
     "progress": 93
   },
   {
@@ -3868,6 +3868,14 @@
     "demon": "Loops of Fury",
     "position": 71,
     "requirement": 73,
+    "player": "[BEAVR] cats1077",
+    "progress": 89
+  },
+  {
+    "demon_id": 642,
+    "demon": "Loops of Fury",
+    "position": 71,
+    "requirement": 73,
     "player": "[UK] CrystalGD",
     "progress": 78
   },
@@ -4701,14 +4709,6 @@
     "position": 85,
     "requirement": 66,
     "player": "[gmccl] Decin",
-    "progress": 81
-  },
-  {
-    "demon_id": 630,
-    "demon": "Sevvend Clubstep",
-    "position": 85,
-    "requirement": 66,
-    "player": "Maciejeczka",
     "progress": 81
   },
   {
@@ -6246,14 +6246,6 @@
     "requirement": 74,
     "player": "[ETPS] nilscoeuk",
     "progress": 84
-  },
-  {
-    "demon_id": 579,
-    "demon": "ORDINARY",
-    "position": 109,
-    "requirement": 74,
-    "player": "flemilio",
-    "progress": 77
   },
   {
     "demon_id": 579,
