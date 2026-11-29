@@ -67,6 +67,11 @@ python --version
 pip --version
 ```
 
+If a **ModuleNotFoundError** is caught when running `scripts/update_records.bat` because it cant find requests, run this in Command Prompt:
+``` bash
+python -m pip install requests
+```
+
 **Run Project**
 ``` bash
 git clone https://github.com/samueljoshua816/chokepointDetector.git
@@ -74,8 +79,8 @@ cd chokepointDetector/latest
 npm install
 npm run dev
 ```
-Open http://localhost:5173/ once the terminal processes the commands.
 
+Open http://localhost:5173/ once the terminal processes the commands.
 
 **Refresh Record Data (Input)**
 Open a new terminal in the project root (`chokepointDetector/`):
@@ -141,8 +146,8 @@ python scripts/recordFilter.py
 - [x] Build the death % distribution map for each level using D3.js
 - [x] Custom coloring based on how often players die to a certain % in a level in comparison to other % s (Scheduled Feature).
 - [ ] Navigation between level pages
-- [ ] Cron job to keep updating the page with new records that meet the minimum % requirement, but aren't completion records, and to add new levels and their data if they enter the top 150. (Replaced with Windows Task Scheduler)
-- [x] Host on Vercel
+- [ ] Cron job to keep updating the page with new records that meet the minimum % requirement, but aren't completion records, and to add new levels and their data if they enter the top 150. (Replaced with Windows Task Scheduler & also a Scheduled Feature)
+- [x] Host on Vercel (Scheduled Feature)
 
 **MVP**:
 At minimum, the project must:
