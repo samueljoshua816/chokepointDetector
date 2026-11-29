@@ -716,16 +716,16 @@
     "demon": "FOREST OF SPIKES",
     "position": 28,
     "requirement": 66,
-    "player": "[JORB] Zephronox",
-    "progress": 75
+    "player": "Bennu",
+    "progress": 78
   },
   {
     "demon_id": 715,
     "demon": "FOREST OF SPIKES",
     "position": 28,
     "requirement": 66,
-    "player": "Bennu",
-    "progress": 73
+    "player": "[JORB] Zephronox",
+    "progress": 75
   },
   {
     "demon_id": 442,
@@ -989,14 +989,6 @@
     "position": 29,
     "requirement": 70,
     "player": "T4G",
-    "progress": 72
-  },
-  {
-    "demon_id": 442,
-    "demon": "Acheron",
-    "position": 29,
-    "requirement": 70,
-    "player": "[CNSLT] playlino",
     "progress": 72
   },
   {
@@ -1685,6 +1677,14 @@
     "position": 42,
     "requirement": 75,
     "player": "Tyreek Bigs",
+    "progress": 90
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "[RHTE] Phantomm",
     "progress": 90
   },
   {
@@ -2420,14 +2420,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[RHTE] Phantomm",
-    "progress": 78
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "chesborge",
     "progress": 78
   },
@@ -2972,6 +2964,14 @@
     "demon": "CHIL",
     "position": 47,
     "requirement": 78,
+    "player": "Nathan Gaming Pro",
+    "progress": 89
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 47,
+    "requirement": 78,
     "player": "bobcob",
     "progress": 87
   },
@@ -2982,14 +2982,6 @@
     "requirement": 78,
     "player": "roostan",
     "progress": 86
-  },
-  {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "Nathan Gaming Pro",
-    "progress": 82
   },
   {
     "demon_id": 652,
@@ -3318,6 +3310,14 @@
     "requirement": 66,
     "player": "[gmccl] craig0",
     "progress": 68
+  },
+  {
+    "demon_id": 737,
+    "demon": "Lost in Time 2",
+    "position": 55,
+    "requirement": 66,
+    "player": "Laurendi",
+    "progress": 82
   },
   {
     "demon_id": 648,
