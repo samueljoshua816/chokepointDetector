@@ -10908,6 +10908,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[CHEET] Pookowski",
+    "progress": 76
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "jilna",
     "progress": 75
   },
@@ -23493,6 +23501,14 @@
     "position": 73,
     "requirement": 66,
     "player": "[DLNW] Dice88",
+    "progress": 100
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 73,
+    "requirement": 66,
+    "player": "[SALAA] AvainPortti",
     "progress": 100
   },
   {
@@ -95973,6 +95989,14 @@
     "position": 149,
     "requirement": 83,
     "player": "[STACK] Jyvl01",
+    "progress": 100
+  },
+  {
+    "demon_id": 475,
+    "demon": "UNKNOWN",
+    "position": 149,
+    "requirement": 83,
+    "player": "suxuna",
     "progress": 100
   },
   {

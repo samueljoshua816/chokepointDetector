@@ -2540,6 +2540,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[CHEET] Pookowski",
+    "progress": 76
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "jilna",
     "progress": 75
   },
