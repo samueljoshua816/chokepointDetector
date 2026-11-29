@@ -4220,6 +4220,14 @@
     "demon": "Calibrate",
     "position": 75,
     "requirement": 63,
+    "player": "kyselo_",
+    "progress": 65
+  },
+  {
+    "demon_id": 683,
+    "demon": "Calibrate",
+    "position": 75,
+    "requirement": 63,
     "player": "[BGDL] soletki",
     "progress": 63
   },

@@ -5180,6 +5180,14 @@
     "demon": "Abyss of Darkness",
     "position": 33,
     "requirement": 75,
+    "player": "[GTS] Sharkified",
+    "progress": 100
+  },
+  {
+    "demon_id": 413,
+    "demon": "Abyss of Darkness",
+    "position": 33,
+    "requirement": 75,
     "player": "[GMT] ApparentlyDan",
     "progress": 98
   },
@@ -17100,6 +17108,14 @@
     "demon": "Snowbound",
     "position": 59,
     "requirement": 68,
+    "player": "merchantperson",
+    "progress": 100
+  },
+  {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 59,
+    "requirement": 68,
     "player": "[SEREK] strikk",
     "progress": 74
   },
@@ -24422,6 +24438,14 @@
     "requirement": 63,
     "player": "maxyop3",
     "progress": 73
+  },
+  {
+    "demon_id": 683,
+    "demon": "Calibrate",
+    "position": 75,
+    "requirement": 63,
+    "player": "kyselo_",
+    "progress": 65
   },
   {
     "demon_id": 683,
@@ -38908,6 +38932,14 @@
     "demon": "Solar Flare",
     "position": 91,
     "requirement": 69,
+    "player": "Bryyaaa",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 91,
+    "requirement": 69,
     "player": "Taianomainen",
     "progress": 100
   },
@@ -45029,6 +45061,14 @@
     "position": 100,
     "requirement": 65,
     "player": "DarkTD",
+    "progress": 100
+  },
+  {
+    "demon_id": 429,
+    "demon": "walter white",
+    "position": 100,
+    "requirement": 65,
+    "player": "[SQDGD] ced168",
     "progress": 100
   },
   {
@@ -79869,6 +79909,14 @@
     "position": 138,
     "requirement": 72,
     "player": "tapirovec",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 138,
+    "requirement": 72,
+    "player": "[BUNNY] ^isabunny^",
     "progress": 100
   },
   {
