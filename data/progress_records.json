@@ -3012,6 +3012,14 @@
     "demon": "Sakupen Circles",
     "position": 51,
     "requirement": 69,
+    "player": "Whiteoff",
+    "progress": 99
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 51,
+    "requirement": 69,
     "player": "[CBD] Kiysa",
     "progress": 82
   },
@@ -3189,14 +3197,6 @@
     "position": 51,
     "requirement": 69,
     "player": "Macik01",
-    "progress": 70
-  },
-  {
-    "demon_id": 391,
-    "demon": "Sakupen Circles",
-    "position": 51,
-    "requirement": 69,
-    "player": "Whiteoff",
     "progress": 70
   },
   {
@@ -4030,6 +4030,14 @@
     "requirement": 66,
     "player": "screenz",
     "progress": 80
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "Meraund",
+    "progress": 79
   },
   {
     "demon_id": 464,
@@ -5381,6 +5389,14 @@
     "position": 92,
     "requirement": 69,
     "player": "Vibrant",
+    "progress": 76
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 92,
+    "requirement": 69,
+    "player": "rexx",
     "progress": 76
   },
   {
