@@ -102,38 +102,38 @@
     "requirement": 60
   },
   {
-    "id": 428,
-    "name": "Silent clubstep",
-    "position": 18,
-    "requirement": 63
-  },
-  {
-    "id": 704,
-    "name": "Ultra Paracosm",
-    "position": 19,
-    "requirement": 37
-  },
-  {
-    "id": 680,
-    "name": "Penumbral",
-    "position": 20,
-    "requirement": 80
-  },
-  {
-    "id": 613,
-    "name": "andromeda",
-    "position": 21,
-    "requirement": 66
-  },
-  {
     "id": 696,
     "name": "KILLSTEALER",
-    "position": 22,
+    "position": 18,
     "requirement": 69
   },
   {
     "id": 649,
     "name": "Subsuming Vortex",
+    "position": 19,
+    "requirement": 66
+  },
+  {
+    "id": 428,
+    "name": "Silent clubstep",
+    "position": 20,
+    "requirement": 63
+  },
+  {
+    "id": 680,
+    "name": "Penumbral",
+    "position": 21,
+    "requirement": 80
+  },
+  {
+    "id": 704,
+    "name": "Ultra Paracosm",
+    "position": 22,
+    "requirement": 37
+  },
+  {
+    "id": 613,
+    "name": "andromeda",
     "position": 23,
     "requirement": 66
   },
@@ -348,555 +348,555 @@
     "requirement": 64
   },
   {
+    "id": 749,
+    "name": "Bellatrix",
+    "position": 59,
+    "requirement": 68
+  },
+  {
     "id": 658,
     "name": "Snowbound",
-    "position": 59,
+    "position": 60,
     "requirement": 68
   },
   {
     "id": 739,
     "name": "Shadow Of The Past",
-    "position": 60,
+    "position": 61,
     "requirement": 76
   },
   {
     "id": 740,
     "name": "ace",
-    "position": 61,
+    "position": 62,
     "requirement": 64
   },
   {
     "id": 379,
     "name": "Firework",
-    "position": 62,
+    "position": 63,
     "requirement": 71
   },
   {
     "id": 663,
     "name": "Through The Gates",
-    "position": 63,
+    "position": 64,
     "requirement": 90
   },
   {
     "id": 614,
     "name": "Apocalyptic Trilogy",
-    "position": 64,
+    "position": 65,
     "requirement": 73
   },
   {
     "id": 707,
     "name": "Pinnacle of Life",
-    "position": 65,
+    "position": 66,
     "requirement": 71
   },
   {
     "id": 587,
     "name": "KOSETSU",
-    "position": 66,
+    "position": 67,
     "requirement": 68
   },
   {
     "id": 741,
     "name": "BLAZEIT",
-    "position": 67,
+    "position": 68,
     "requirement": 66
   },
   {
     "id": 667,
     "name": "Voltage",
-    "position": 68,
+    "position": 69,
     "requirement": 57
   },
   {
     "id": 673,
     "name": "NOMAD",
-    "position": 69,
+    "position": 70,
     "requirement": 72
   },
   {
     "id": 705,
     "name": "NervHell",
-    "position": 70,
+    "position": 71,
     "requirement": 64
   },
   {
     "id": 642,
     "name": "Loops of Fury",
-    "position": 71,
+    "position": 72,
     "requirement": 73
   },
   {
     "id": 681,
     "name": "Fracture",
-    "position": 72,
+    "position": 73,
     "requirement": 66
   },
   {
     "id": 464,
     "name": "poocubed",
-    "position": 73,
+    "position": 74,
     "requirement": 66
   },
   {
     "id": 748,
     "name": "Hazard Duty Pay",
-    "position": 74,
+    "position": 75,
     "requirement": 71
   },
   {
     "id": 683,
     "name": "Calibrate",
-    "position": 75,
+    "position": 76,
     "requirement": 63
   },
   {
     "id": 487,
     "name": "MINUSdry",
-    "position": 76,
+    "position": 77,
     "requirement": 75
   },
   {
     "id": 558,
     "name": "Deadlier Clubstep",
-    "position": 77,
+    "position": 78,
     "requirement": 70
   },
   {
     "id": 427,
     "name": "The Hallucination",
-    "position": 78,
+    "position": 79,
     "requirement": 66
   },
   {
     "id": 735,
     "name": "Blooming Blossoms",
-    "position": 79,
+    "position": 80,
     "requirement": 77
   },
   {
     "id": 526,
     "name": "COMBUSTION",
-    "position": 80,
+    "position": 81,
     "requirement": 76
   },
   {
     "id": 496,
     "name": "Saul Goodman",
-    "position": 81,
+    "position": 82,
     "requirement": 70
   },
   {
     "id": 684,
     "name": "BRITNEY NO SCLEARS",
-    "position": 82,
+    "position": 83,
     "requirement": 76
   },
   {
     "id": 674,
     "name": "Stellar Night",
-    "position": 83,
+    "position": 84,
     "requirement": 78
   },
   {
     "id": 615,
     "name": "Gaggatrondra",
-    "position": 84,
+    "position": 85,
     "requirement": 68
   },
   {
     "id": 630,
     "name": "Sevvend Clubstep",
-    "position": 85,
+    "position": 86,
     "requirement": 66
   },
   {
     "id": 485,
     "name": "Edge of Destiny",
-    "position": 86,
+    "position": 87,
     "requirement": 73
   },
   {
     "id": 699,
     "name": "Losing Your Mind",
-    "position": 87,
+    "position": 88,
     "requirement": 67
   },
   {
     "id": 734,
     "name": "ETERNALtheory",
-    "position": 88,
+    "position": 89,
     "requirement": 100
   },
   {
     "id": 713,
     "name": "Haunted Ship",
-    "position": 89,
+    "position": 90,
     "requirement": 61
   },
   {
     "id": 610,
     "name": "The Plunge",
-    "position": 90,
+    "position": 91,
     "requirement": 67
   },
   {
     "id": 495,
     "name": "Solar Flare",
-    "position": 91,
+    "position": 92,
     "requirement": 69
   },
   {
     "id": 670,
     "name": "The Catacombs",
-    "position": 92,
+    "position": 93,
     "requirement": 60
   },
   {
     "id": 467,
     "name": "LIMBO",
-    "position": 93,
+    "position": 94,
     "requirement": 64
   },
   {
     "id": 511,
     "name": "Codependence",
-    "position": 94,
+    "position": 95,
     "requirement": 78
   },
   {
     "id": 606,
     "name": "Collapse",
-    "position": 95,
+    "position": 96,
     "requirement": 66
   },
   {
     "id": 551,
     "name": "Belladonna",
-    "position": 96,
+    "position": 97,
     "requirement": 70
   },
   {
     "id": 439,
     "name": "Mayhem",
-    "position": 97,
+    "position": 98,
     "requirement": 57
   },
   {
     "id": 672,
     "name": "CHROMACAVE",
-    "position": 98,
+    "position": 99,
     "requirement": 82
   },
   {
     "id": 650,
     "name": "Wavterminal",
-    "position": 99,
+    "position": 100,
     "requirement": 73
   },
   {
     "id": 429,
     "name": "walter white",
-    "position": 100,
+    "position": 101,
     "requirement": 65
   },
   {
     "id": 653,
     "name": "Infinite Chaos",
-    "position": 101,
+    "position": 102,
     "requirement": 70
   },
   {
     "id": 712,
     "name": "Make Paul Dance",
-    "position": 102,
+    "position": 103,
     "requirement": 57
   },
   {
     "id": 627,
     "name": "Operation Evolution",
-    "position": 103,
+    "position": 104,
     "requirement": 76
   },
   {
     "id": 521,
     "name": "Damascus",
-    "position": 104,
+    "position": 105,
     "requirement": 69
   },
   {
     "id": 659,
     "name": "Decks Dark",
-    "position": 105,
+    "position": 106,
     "requirement": 77
   },
   {
     "id": 547,
     "name": "SARYYX NEVER CLEAR",
-    "position": 106,
+    "position": 107,
     "requirement": 74
   },
   {
     "id": 590,
     "name": "The Yangire",
-    "position": 107,
+    "position": 108,
     "requirement": 73
   },
   {
     "id": 540,
     "name": "Climax",
-    "position": 108,
+    "position": 109,
     "requirement": 70
   },
   {
     "id": 579,
     "name": "ORDINARY",
-    "position": 109,
+    "position": 110,
     "requirement": 74
   },
   {
     "id": 732,
     "name": "Marks",
-    "position": 110,
+    "position": 111,
     "requirement": 100
   },
   {
     "id": 469,
     "name": "Sinister Silence",
-    "position": 111,
+    "position": 112,
     "requirement": 69
   },
   {
     "id": 633,
     "name": "THE JET ENGINE",
-    "position": 112,
+    "position": 113,
     "requirement": 71
   },
   {
     "id": 588,
     "name": "Coalescence",
-    "position": 113,
+    "position": 114,
     "requirement": 69
   },
   {
     "id": 549,
     "name": "Midnight",
-    "position": 114,
+    "position": 115,
     "requirement": 74
   },
   {
     "id": 701,
     "name": "Doppler",
-    "position": 115,
+    "position": 116,
     "requirement": 100
   },
   {
     "id": 622,
     "name": "Cimmerian Shade",
-    "position": 116,
+    "position": 117,
     "requirement": 81
   },
   {
     "id": 570,
     "name": "PSYCHOPATH",
-    "position": 117,
+    "position": 118,
     "requirement": 70
   },
   {
     "id": 676,
     "name": "TrakineS",
-    "position": 118,
+    "position": 119,
     "requirement": 77
   },
   {
     "id": 690,
     "name": "Between Duality",
-    "position": 119,
+    "position": 120,
     "requirement": 100
   },
   {
     "id": 383,
     "name": "arcturus",
-    "position": 120,
+    "position": 121,
     "requirement": 74
   },
   {
     "id": 744,
     "name": "l o v e",
-    "position": 121,
+    "position": 122,
     "requirement": 100
   },
   {
     "id": 675,
     "name": "Diabolic ClubStep",
-    "position": 122,
+    "position": 123,
     "requirement": 100
   },
   {
     "id": 605,
     "name": "BEELINE",
-    "position": 123,
+    "position": 124,
     "requirement": 71
   },
   {
     "id": 682,
     "name": "DreamStep",
-    "position": 124,
+    "position": 125,
     "requirement": 100
   },
   {
     "id": 349,
     "name": "Sonic Wave Infinity",
-    "position": 125,
+    "position": 126,
     "requirement": 68
   },
   {
     "id": 747,
     "name": "Abocto",
-    "position": 126,
+    "position": 127,
     "requirement": 100
   },
   {
     "id": 250,
     "name": "Tartarus",
-    "position": 127,
+    "position": 128,
     "requirement": 64
   },
   {
     "id": 595,
     "name": "Waterfall",
-    "position": 128,
+    "position": 129,
     "requirement": 71
   },
   {
     "id": 555,
     "name": "Jigsaw",
-    "position": 129,
+    "position": 130,
     "requirement": 70
   },
   {
     "id": 525,
     "name": "Delta",
-    "position": 130,
+    "position": 131,
     "requirement": 69
   },
   {
     "id": 687,
     "name": "Trickshot",
-    "position": 131,
+    "position": 132,
     "requirement": 100
   },
   {
     "id": 599,
     "name": "BPATA MPAKA",
-    "position": 132,
+    "position": 133,
     "requirement": 71
   },
   {
     "id": 738,
     "name": "blight",
-    "position": 133,
+    "position": 134,
     "requirement": 100
   },
   {
     "id": 583,
     "name": "Natural Disaster",
-    "position": 134,
+    "position": 135,
     "requirement": 71
   },
   {
     "id": 662,
     "name": "The Wonder of You",
-    "position": 135,
+    "position": 136,
     "requirement": 100
   },
   {
     "id": 678,
     "name": "Dualist",
-    "position": 136,
+    "position": 137,
     "requirement": 100
   },
   {
     "id": 710,
     "name": "Sanctity",
-    "position": 137,
+    "position": 138,
     "requirement": 100
   },
   {
     "id": 274,
     "name": "The Golden",
-    "position": 138,
+    "position": 139,
     "requirement": 72
   },
   {
     "id": 743,
     "name": "frame reframe",
-    "position": 139,
+    "position": 140,
     "requirement": 100
   },
   {
     "id": 425,
     "name": "Oblivion",
-    "position": 140,
+    "position": 141,
     "requirement": 72
   },
   {
     "id": 578,
     "name": "Viprin UFO",
-    "position": 141,
+    "position": 142,
     "requirement": 66
   },
   {
     "id": 539,
     "name": "NETWORK",
-    "position": 142,
+    "position": 143,
     "requirement": 76
   },
   {
     "id": 568,
     "name": "ATOMIC CANNON Mk III",
-    "position": 143,
+    "position": 144,
     "requirement": 66
   },
   {
     "id": 497,
     "name": "Terminal Rampancy",
-    "position": 144,
+    "position": 145,
     "requirement": 73
   },
   {
     "id": 393,
     "name": "Verdant Landscape",
-    "position": 145,
+    "position": 146,
     "requirement": 63
   },
   {
     "id": 665,
     "name": "Levigo",
-    "position": 146,
+    "position": 147,
     "requirement": 100
   },
   {
     "id": 582,
     "name": "Checked Steam",
-    "position": 147,
+    "position": 148,
     "requirement": 70
   },
   {
     "id": 716,
     "name": "Heavenly Sakupen",
-    "position": 148,
+    "position": 149,
     "requirement": 100
   },
   {
     "id": 475,
     "name": "UNKNOWN",
-    "position": 149,
-    "requirement": 83
-  },
-  {
-    "id": 714,
-    "name": "SPIRIT OVERCLOCK",
     "position": 150,
-    "requirement": 100
+    "requirement": 83
   }
 ]
