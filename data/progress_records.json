@@ -3672,137 +3672,9 @@
     "progress": 71
   },
   {
-    "demon_id": 587,
-    "demon": "KOSETSU",
-    "position": 67,
-    "requirement": 68,
-    "player": "Zaaforus",
-    "progress": 82
-  },
-  {
-    "demon_id": 587,
-    "demon": "KOSETSU",
-    "position": 67,
-    "requirement": 68,
-    "player": "[BLKHL] ZaZa GD",
-    "progress": 82
-  },
-  {
-    "demon_id": 587,
-    "demon": "KOSETSU",
-    "position": 67,
-    "requirement": 68,
-    "player": "oof my way",
-    "progress": 72
-  },
-  {
-    "demon_id": 587,
-    "demon": "KOSETSU",
-    "position": 67,
-    "requirement": 68,
-    "player": "bleepable",
-    "progress": 70
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "ArdiGD",
-    "progress": 67
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "[RF] Trixsm",
-    "progress": 63
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "MythicGD",
-    "progress": 61
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "exakic",
-    "progress": 60
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "Chispii04",
-    "progress": 60
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "pidan2222",
-    "progress": 59
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "Cheeburger",
-    "progress": 59
-  },
-  {
-    "demon_id": 667,
-    "demon": "Voltage",
-    "position": 69,
-    "requirement": 57,
-    "player": "[GDYU] AlexPP223",
-    "progress": 57
-  },
-  {
-    "demon_id": 673,
-    "demon": "NOMAD",
-    "position": 70,
-    "requirement": 72,
-    "player": "oven",
-    "progress": 78
-  },
-  {
-    "demon_id": 673,
-    "demon": "NOMAD",
-    "position": 70,
-    "requirement": 72,
-    "player": "[HOLA] Foxdee",
-    "progress": 75
-  },
-  {
-    "demon_id": 673,
-    "demon": "NOMAD",
-    "position": 70,
-    "requirement": 72,
-    "player": "shawtyyshurryyy",
-    "progress": 75
-  },
-  {
-    "demon_id": 673,
-    "demon": "NOMAD",
-    "position": 70,
-    "requirement": 72,
-    "player": "JackoXD⁩",
-    "progress": 73
-  },
-  {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "Bacolor",
     "progress": 90
@@ -3810,7 +3682,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "ExiliuS",
     "progress": 81
@@ -3818,7 +3690,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "tober",
     "progress": 81
@@ -3826,7 +3698,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "[LARP] latenightpiss",
     "progress": 76
@@ -3834,7 +3706,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "[NDSH] MoyaiX",
     "progress": 69
@@ -3842,7 +3714,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "vulcanium4",
     "progress": 66
@@ -3850,7 +3722,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "Zaffy",
     "progress": 65
@@ -3858,7 +3730,7 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "Turt1e",
     "progress": 64
@@ -3866,10 +3738,138 @@
   {
     "demon_id": 705,
     "demon": "NervHell",
-    "position": 71,
+    "position": 67,
     "requirement": 64,
     "player": "kyno",
     "progress": 64
+  },
+  {
+    "demon_id": 587,
+    "demon": "KOSETSU",
+    "position": 68,
+    "requirement": 68,
+    "player": "Zaaforus",
+    "progress": 82
+  },
+  {
+    "demon_id": 587,
+    "demon": "KOSETSU",
+    "position": 68,
+    "requirement": 68,
+    "player": "[BLKHL] ZaZa GD",
+    "progress": 82
+  },
+  {
+    "demon_id": 587,
+    "demon": "KOSETSU",
+    "position": 68,
+    "requirement": 68,
+    "player": "oof my way",
+    "progress": 72
+  },
+  {
+    "demon_id": 587,
+    "demon": "KOSETSU",
+    "position": 68,
+    "requirement": 68,
+    "player": "bleepable",
+    "progress": 70
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "ArdiGD",
+    "progress": 67
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "[RF] Trixsm",
+    "progress": 63
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "MythicGD",
+    "progress": 61
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "exakic",
+    "progress": 60
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "Chispii04",
+    "progress": 60
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "pidan2222",
+    "progress": 59
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "Cheeburger",
+    "progress": 59
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "[GDYU] AlexPP223",
+    "progress": 57
+  },
+  {
+    "demon_id": 673,
+    "demon": "NOMAD",
+    "position": 71,
+    "requirement": 72,
+    "player": "oven",
+    "progress": 78
+  },
+  {
+    "demon_id": 673,
+    "demon": "NOMAD",
+    "position": 71,
+    "requirement": 72,
+    "player": "[HOLA] Foxdee",
+    "progress": 75
+  },
+  {
+    "demon_id": 673,
+    "demon": "NOMAD",
+    "position": 71,
+    "requirement": 72,
+    "player": "shawtyyshurryyy",
+    "progress": 75
+  },
+  {
+    "demon_id": 673,
+    "demon": "NOMAD",
+    "position": 71,
+    "requirement": 72,
+    "player": "JackoXD⁩",
+    "progress": 73
   },
   {
     "demon_id": 642,

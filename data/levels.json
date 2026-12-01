@@ -396,34 +396,34 @@
     "requirement": 71
   },
   {
+    "id": 705,
+    "name": "NervHell",
+    "position": 67,
+    "requirement": 64
+  },
+  {
     "id": 587,
     "name": "KOSETSU",
-    "position": 67,
+    "position": 68,
     "requirement": 68
   },
   {
     "id": 741,
     "name": "BLAZEIT",
-    "position": 68,
+    "position": 69,
     "requirement": 66
   },
   {
     "id": 667,
     "name": "Voltage",
-    "position": 69,
+    "position": 70,
     "requirement": 57
   },
   {
     "id": 673,
     "name": "NOMAD",
-    "position": 70,
-    "requirement": 72
-  },
-  {
-    "id": 705,
-    "name": "NervHell",
     "position": 71,
-    "requirement": 64
+    "requirement": 72
   },
   {
     "id": 642,
