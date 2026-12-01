@@ -700,14 +700,6 @@
     "demon": "Avernus",
     "position": 27,
     "requirement": 67,
-    "player": "Korppu",
-    "progress": 79
-  },
-  {
-    "demon_id": 486,
-    "demon": "Avernus",
-    "position": 27,
-    "requirement": 67,
     "player": "Imbeemed",
     "progress": 70
   },
@@ -1612,6 +1604,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[ID] surn",
+    "progress": 93
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "dizbro",
     "progress": 92
   },
@@ -1845,6 +1845,14 @@
     "position": 42,
     "requirement": 75,
     "player": "[SR53] icey",
+    "progress": 86
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "HotSauceFear",
     "progress": 86
   },
   {
@@ -2332,14 +2340,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "RwandanRhubarb6",
-    "progress": 79
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "IncredibleEJ",
     "progress": 79
   },
@@ -2684,14 +2684,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "HotSauceFear",
-    "progress": 75
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "[GDC] Eskimi",
     "progress": 75
   },
@@ -2864,6 +2856,14 @@
     "progress": 73
   },
   {
+    "demon_id": 679,
+    "demon": "BEING HOME",
+    "position": 45,
+    "requirement": 73,
+    "player": "Krivar",
+    "progress": 73
+  },
+  {
     "demon_id": 516,
     "demon": "Deimos",
     "position": 46,
@@ -2988,6 +2988,14 @@
     "demon": "CHIL",
     "position": 47,
     "requirement": 78,
+    "player": "SirAlekReal",
+    "progress": 85
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 47,
+    "requirement": 78,
     "player": "Maciejeczka",
     "progress": 81
   },
@@ -3006,14 +3014,6 @@
     "requirement": 71,
     "player": "sawyer",
     "progress": 82
-  },
-  {
-    "demon_id": 391,
-    "demon": "Sakupen Circles",
-    "position": 51,
-    "requirement": 69,
-    "player": "Whiteoff",
-    "progress": 99
   },
   {
     "demon_id": 391,
@@ -3956,14 +3956,6 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
-    "player": "[APPLE] Batthumbs",
-    "progress": 88
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 74,
-    "requirement": 66,
     "player": "ThDiego740",
     "progress": 88
   },
@@ -4084,6 +4076,14 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
+    "player": "Ouistiti",
+    "progress": 77
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
     "player": "[CBD] ejgpsyched",
     "progress": 75
   },
@@ -4157,6 +4157,14 @@
     "position": 74,
     "requirement": 66,
     "player": "NiklasOT",
+    "progress": 67
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "nepaloon",
     "progress": 67
   },
   {
@@ -4400,6 +4408,14 @@
     "progress": 66
   },
   {
+    "demon_id": 427,
+    "demon": "The Hallucination",
+    "position": 79,
+    "requirement": 66,
+    "player": "tiltbro",
+    "progress": 66
+  },
+  {
     "demon_id": 735,
     "demon": "Blooming Blossoms",
     "position": 80,
@@ -4494,6 +4510,14 @@
     "requirement": 70,
     "player": "Layner",
     "progress": 88
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
+    "player": "Arc",
+    "progress": 79
   },
   {
     "demon_id": 496,
