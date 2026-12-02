@@ -276,22 +276,22 @@
     "requirement": 70
   },
   {
-    "id": 652,
-    "name": "CHIL",
-    "position": 47,
-    "requirement": 78
-  },
-  {
     "id": 677,
     "name": "zorin",
-    "position": 48,
+    "position": 47,
     "requirement": 62
   },
   {
     "id": 708,
     "name": "Prismline",
-    "position": 49,
+    "position": 48,
     "requirement": 71
+  },
+  {
+    "id": 652,
+    "name": "CHIL",
+    "position": 49,
+    "requirement": 78
   },
   {
     "id": 731,

@@ -1500,14 +1500,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "Buckle",
-    "progress": 95
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "boje",
     "progress": 95
   },
@@ -2960,57 +2952,9 @@
     "progress": 70
   },
   {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "Exeleb",
-    "progress": 92
-  },
-  {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "Nathan Gaming Pro",
-    "progress": 89
-  },
-  {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "bobcob",
-    "progress": 87
-  },
-  {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "roostan",
-    "progress": 86
-  },
-  {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "SirAlekReal",
-    "progress": 85
-  },
-  {
-    "demon_id": 652,
-    "demon": "CHIL",
-    "position": 47,
-    "requirement": 78,
-    "player": "Maciejeczka",
-    "progress": 81
-  },
-  {
     "demon_id": 677,
     "demon": "zorin",
-    "position": 48,
+    "position": 47,
     "requirement": 62,
     "player": "slusset",
     "progress": 83
@@ -3018,10 +2962,58 @@
   {
     "demon_id": 708,
     "demon": "Prismline",
-    "position": 49,
+    "position": 48,
     "requirement": 71,
     "player": "sawyer",
     "progress": 82
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 49,
+    "requirement": 78,
+    "player": "Exeleb",
+    "progress": 92
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 49,
+    "requirement": 78,
+    "player": "Nathan Gaming Pro",
+    "progress": 89
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 49,
+    "requirement": 78,
+    "player": "bobcob",
+    "progress": 87
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 49,
+    "requirement": 78,
+    "player": "roostan",
+    "progress": 86
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 49,
+    "requirement": 78,
+    "player": "SirAlekReal",
+    "progress": 85
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 49,
+    "requirement": 78,
+    "player": "Maciejeczka",
+    "progress": 81
   },
   {
     "demon_id": 391,
@@ -3213,6 +3205,14 @@
     "position": 51,
     "requirement": 69,
     "player": "woolfys",
+    "progress": 70
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 51,
+    "requirement": 69,
+    "player": "AJXPRO [PR]",
     "progress": 70
   },
   {
@@ -4126,6 +4126,14 @@
     "requirement": 66,
     "player": "[COMET] Lemon!",
     "progress": 75
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "Glowclear",
+    "progress": 74
   },
   {
     "demon_id": 464,
@@ -5606,14 +5614,6 @@
     "requirement": 64,
     "player": "Crazydash17",
     "progress": 80
-  },
-  {
-    "demon_id": 467,
-    "demon": "LIMBO",
-    "position": 94,
-    "requirement": 64,
-    "player": "Dandy Chiggins",
-    "progress": 79
   },
   {
     "demon_id": 467,
