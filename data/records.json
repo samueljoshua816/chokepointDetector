@@ -812,6 +812,14 @@
     "demon": "Ashley Wave Trials",
     "position": 16,
     "requirement": 77,
+    "player": "uzuudeen",
+    "progress": 100
+  },
+  {
+    "demon_id": 669,
+    "demon": "Ashley Wave Trials",
+    "position": 16,
+    "requirement": 77,
     "player": "WavStar",
     "progress": 77
   },
@@ -1709,6 +1717,14 @@
     "position": 22,
     "requirement": 37,
     "player": "[OG] ProudGiraffe311",
+    "progress": 100
+  },
+  {
+    "demon_id": 704,
+    "demon": "Ultra Paracosm",
+    "position": 22,
+    "requirement": 37,
+    "player": "[GTS] Sharkified",
     "progress": 100
   },
   {
@@ -2805,6 +2821,14 @@
     "position": 27,
     "requirement": 67,
     "player": "Korppu",
+    "progress": 100
+  },
+  {
+    "demon_id": 486,
+    "demon": "Avernus",
+    "position": 27,
+    "requirement": 67,
+    "player": "[UCH] pizi",
     "progress": 100
   },
   {
@@ -5196,6 +5220,14 @@
     "demon": "Abyss of Darkness",
     "position": 33,
     "requirement": 75,
+    "player": "ItzOguzok",
+    "progress": 100
+  },
+  {
+    "demon_id": 413,
+    "demon": "Abyss of Darkness",
+    "position": 33,
+    "requirement": 75,
     "player": "[GMT] ApparentlyDan",
     "progress": 98
   },
@@ -5221,14 +5253,6 @@
     "position": 33,
     "requirement": 75,
     "player": "[HOLA] Pimpollas",
-    "progress": 95
-  },
-  {
-    "demon_id": 413,
-    "demon": "Abyss of Darkness",
-    "position": 33,
-    "requirement": 75,
-    "player": "ItzOguzok",
     "progress": 95
   },
   {
@@ -9900,6 +9924,22 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[RHTE] Phantomm",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "MultiWasHere",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ainiru",
     "progress": 98
   },
@@ -10101,14 +10141,6 @@
     "position": 42,
     "requirement": 75,
     "player": "Tyreek Bigs",
-    "progress": 90
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
-    "player": "[RHTE] Phantomm",
     "progress": 90
   },
   {
@@ -10564,6 +10596,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "Jetts",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ItzQueney",
     "progress": 80
   },
@@ -10845,6 +10885,14 @@
     "position": 42,
     "requirement": 75,
     "player": "zxydGD",
+    "progress": 77
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "Schlomp",
     "progress": 77
   },
   {
@@ -11430,6 +11478,14 @@
     "requirement": 71,
     "player": "[NCSC] Daevie",
     "progress": 76
+  },
+  {
+    "demon_id": 612,
+    "demon": "Subterminal Point",
+    "position": 43,
+    "requirement": 71,
+    "player": "sawyer",
+    "progress": 74
   },
   {
     "demon_id": 612,
@@ -13932,6 +13988,14 @@
     "demon": "CHIL",
     "position": 47,
     "requirement": 78,
+    "player": "Slaughter",
+    "progress": 100
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 47,
+    "requirement": 78,
     "player": "Exeleb",
     "progress": 92
   },
@@ -16318,6 +16382,14 @@
     "requirement": 68,
     "player": "viipr",
     "progress": 100
+  },
+  {
+    "demon_id": 648,
+    "demon": "Silentlocked",
+    "position": 56,
+    "requirement": 68,
+    "player": "sawyer",
+    "progress": 94
   },
   {
     "demon_id": 648,
@@ -19212,6 +19284,14 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
+    "player": "Lorde",
+    "progress": 100
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
     "player": "Zwariowany Wojtek",
     "progress": 97
   },
@@ -21768,6 +21848,14 @@
     "progress": 100
   },
   {
+    "demon_id": 681,
+    "demon": "Fracture",
+    "position": 73,
+    "requirement": 66,
+    "player": "[UCH] pizi",
+    "progress": 100
+  },
+  {
     "demon_id": 464,
     "demon": "poocubed",
     "position": 74,
@@ -23700,6 +23788,22 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
+    "player": "[HOLA] DeividG",
+    "progress": 100
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "Jmg",
+    "progress": 100
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
     "player": "Crabicle",
     "progress": 98
   },
@@ -23750,6 +23854,14 @@
     "requirement": 66,
     "player": "Nightmarri",
     "progress": 91
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "NMSpeedruns",
+    "progress": 90
   },
   {
     "demon_id": 464,
@@ -23932,23 +24044,7 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
-    "player": "Jmg",
-    "progress": 70
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 74,
-    "requirement": 66,
     "player": "Cewz",
-    "progress": 67
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 74,
-    "requirement": 66,
-    "player": "NMSpeedruns",
     "progress": 67
   },
   {
@@ -23989,6 +24085,14 @@
     "position": 74,
     "requirement": 66,
     "player": "jf",
+    "progress": 66
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "vVoid",
     "progress": 66
   },
   {
@@ -39180,6 +39284,14 @@
     "demon": "Solar Flare",
     "position": 92,
     "requirement": 69,
+    "player": "[tq] Pumben",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 92,
+    "requirement": 69,
     "player": "[GFSM] Sfan",
     "progress": 92
   },
@@ -50420,6 +50532,14 @@
     "demon": "ORDINARY",
     "position": 110,
     "requirement": 74,
+    "player": "HexzGMD",
+    "progress": 100
+  },
+  {
+    "demon_id": 579,
+    "demon": "ORDINARY",
+    "position": 110,
+    "requirement": 74,
     "player": "[USSR] Внибрачьная Систренка Эйриле",
     "progress": 88
   },
@@ -51085,6 +51205,14 @@
     "position": 112,
     "requirement": 69,
     "player": "[RHTE] Phantomm",
+    "progress": 100
+  },
+  {
+    "demon_id": 469,
+    "demon": "Sinister Silence",
+    "position": 112,
+    "requirement": 69,
+    "player": "Thinman",
     "progress": 100
   },
   {
@@ -64868,6 +64996,22 @@
     "demon": "Tartarus",
     "position": 128,
     "requirement": 64,
+    "player": "termintort",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 128,
+    "requirement": 64,
+    "player": "Jastipoika",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 128,
+    "requirement": 64,
     "player": "[FOWL] plazma",
     "progress": 98
   },
@@ -72688,6 +72832,14 @@
     "progress": 100
   },
   {
+    "demon_id": 710,
+    "demon": "Sanctity",
+    "position": 138,
+    "requirement": 100,
+    "player": "[BHO] ItzMira",
+    "progress": 100
+  },
+  {
     "demon_id": 274,
     "demon": "The Golden",
     "position": 139,
@@ -80316,6 +80468,14 @@
     "demon": "The Golden",
     "position": 139,
     "requirement": 72,
+    "player": "[j] Catan09",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 139,
+    "requirement": 72,
     "player": "[BUNNY] ^isabunny^",
     "progress": 100
   },
@@ -86220,6 +86380,14 @@
     "demon": "Oblivion",
     "position": 141,
     "requirement": 72,
+    "player": "XanderBit",
+    "progress": 100
+  },
+  {
+    "demon_id": 425,
+    "demon": "Oblivion",
+    "position": 141,
+    "requirement": 72,
     "player": "otchim darosiwa",
     "progress": 94
   },
@@ -91204,6 +91372,14 @@
     "demon": "Levigo",
     "position": 147,
     "requirement": 100,
+    "player": "DinoDuckAndy",
+    "progress": 100
+  },
+  {
+    "demon_id": 665,
+    "demon": "Levigo",
+    "position": 147,
+    "requirement": 100,
     "player": "[MEALY] zLevii",
     "progress": 100
   },
@@ -91901,6 +92077,14 @@
     "position": 149,
     "requirement": 100,
     "player": "[OX] zsakos",
+    "progress": 100
+  },
+  {
+    "demon_id": 716,
+    "demon": "Heavenly Sakupen",
+    "position": 149,
+    "requirement": 100,
+    "player": "Nyxi",
     "progress": 100
   },
   {
@@ -96517,6 +96701,14 @@
     "position": 150,
     "requirement": 83,
     "player": "[SALAA] AvainPortti",
+    "progress": 100
+  },
+  {
+    "demon_id": 475,
+    "demon": "UNKNOWN",
+    "position": 150,
+    "requirement": 83,
+    "player": "Wuffels_GD",
     "progress": 100
   },
   {
