@@ -444,14 +444,6 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "humptwe",
-    "progress": 65
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 20,
-    "requirement": 63,
     "player": "TrollFaceGaming",
     "progress": 65
   },
@@ -590,6 +582,14 @@
     "requirement": 66,
     "player": "Eban Parksa",
     "progress": 99
+  },
+  {
+    "demon_id": 613,
+    "demon": "andromeda",
+    "position": 23,
+    "requirement": 66,
+    "player": "[WBT] Martin",
+    "progress": 75
   },
   {
     "demon_id": 613,
@@ -1741,6 +1741,14 @@
     "position": 42,
     "requirement": 75,
     "player": "[CBFA] NotZevix",
+    "progress": 87
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "Chxssy",
     "progress": 87
   },
   {
