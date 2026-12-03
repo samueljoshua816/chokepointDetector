@@ -30236,6 +30236,14 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
+    "player": "GameFoxGD",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
     "player": "[SEREK] gotsmile",
     "progress": 91
   },
@@ -39245,6 +39253,14 @@
     "position": 92,
     "requirement": 69,
     "player": "ZtxGMD",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 92,
+    "requirement": 69,
+    "player": "[VLTRA] Nocturnis",
     "progress": 100
   },
   {
