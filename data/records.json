@@ -58436,6 +58436,14 @@
     "demon": "Sonic Wave Infinity",
     "position": 126,
     "requirement": 68,
+    "player": "[SALAA] AvainPortti",
+    "progress": 100
+  },
+  {
+    "demon_id": 349,
+    "demon": "Sonic Wave Infinity",
+    "position": 126,
+    "requirement": 68,
     "player": "DAST",
     "progress": 79
   },
@@ -69816,6 +69824,14 @@
     "progress": 100
   },
   {
+    "demon_id": 687,
+    "demon": "Trickshot",
+    "position": 132,
+    "requirement": 100,
+    "player": "[MORGZ] Jubicu",
+    "progress": 100
+  },
+  {
     "demon_id": 599,
     "demon": "BPATA MPAKA",
     "position": 133,
@@ -72517,6 +72533,14 @@
     "position": 136,
     "requirement": 100,
     "player": "1lyxaa",
+    "progress": 100
+  },
+  {
+    "demon_id": 662,
+    "demon": "The Wonder of You",
+    "position": 136,
+    "requirement": 100,
+    "player": "Kafpu",
     "progress": 100
   },
   {
@@ -80733,6 +80757,14 @@
     "position": 139,
     "requirement": 72,
     "player": "[BUNNY] ^isabunny^",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 139,
+    "requirement": 72,
+    "player": "GD_kid(NL)",
     "progress": 100
   },
   {
@@ -92365,6 +92397,14 @@
     "position": 149,
     "requirement": 100,
     "player": "Nyxi",
+    "progress": 100
+  },
+  {
+    "demon_id": 716,
+    "demon": "Heavenly Sakupen",
+    "position": 149,
+    "requirement": 100,
+    "player": "Bloff",
     "progress": 100
   },
   {
