@@ -6604,6 +6604,14 @@
     "demon": "Kyouki",
     "position": 35,
     "requirement": 72,
+    "player": "[OBCD] Oblivionus",
+    "progress": 98
+  },
+  {
+    "demon_id": 468,
+    "demon": "Kyouki",
+    "position": 35,
+    "requirement": 72,
     "player": "[EZ] AleZiniX",
     "progress": 97
   },
@@ -6700,14 +6708,6 @@
     "demon": "Kyouki",
     "position": 35,
     "requirement": 72,
-    "player": "[OBCD] Oblivionus",
-    "progress": 81
-  },
-  {
-    "demon_id": 468,
-    "demon": "Kyouki",
-    "position": 35,
-    "requirement": 72,
     "player": "lamp86",
     "progress": 78
   },
@@ -6757,6 +6757,14 @@
     "position": 36,
     "requirement": 72,
     "player": "[ILUV] GDmuno",
+    "progress": 100
+  },
+  {
+    "demon_id": 706,
+    "demon": "Sacrifice",
+    "position": 36,
+    "requirement": 72,
+    "player": "jolpaa",
     "progress": 100
   },
   {
@@ -10421,6 +10429,14 @@
     "position": 42,
     "requirement": 75,
     "player": "rgaix6fm",
+    "progress": 83
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "Ermasnat",
     "progress": 83
   },
   {
@@ -16284,6 +16300,14 @@
     "demon": "The Salt Factory",
     "position": 53,
     "requirement": 66,
+    "player": "CrasherNova",
+    "progress": 73
+  },
+  {
+    "demon_id": 655,
+    "demon": "The Salt Factory",
+    "position": 53,
+    "requirement": 66,
     "player": "[gmccl] craig0",
     "progress": 68
   },
@@ -17333,6 +17357,14 @@
     "position": 60,
     "requirement": 68,
     "player": "chandelle",
+    "progress": 72
+  },
+  {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 60,
+    "requirement": 68,
+    "player": "fxpusphire",
     "progress": 72
   },
   {
@@ -24748,6 +24780,14 @@
     "demon": "Calibrate",
     "position": 76,
     "requirement": 63,
+    "player": "[YAHO] 토비드",
+    "progress": 100
+  },
+  {
+    "demon_id": 683,
+    "demon": "Calibrate",
+    "position": 76,
+    "requirement": 63,
     "player": "[KAN] Hypa",
     "progress": 94
   },
@@ -27141,6 +27181,14 @@
     "position": 79,
     "requirement": 66,
     "player": "[OG] ColossalOrange",
+    "progress": 100
+  },
+  {
+    "demon_id": 427,
+    "demon": "The Hallucination",
+    "position": 79,
+    "requirement": 66,
+    "player": "[YAHO] 토비드",
     "progress": 100
   },
   {
@@ -45564,6 +45612,14 @@
     "demon": "walter white",
     "position": 101,
     "requirement": 65,
+    "player": "[YAHO] 토비드",
+    "progress": 100
+  },
+  {
+    "demon_id": 429,
+    "demon": "walter white",
+    "position": 101,
+    "requirement": 65,
     "player": "KlimK",
     "progress": 91
   },
@@ -58372,6 +58428,14 @@
     "demon": "Sonic Wave Infinity",
     "position": 126,
     "requirement": 68,
+    "player": "[YAHO] 토비드",
+    "progress": 100
+  },
+  {
+    "demon_id": 349,
+    "demon": "Sonic Wave Infinity",
+    "position": 126,
+    "requirement": 68,
     "player": "DAST",
     "progress": 79
   },
@@ -65156,6 +65220,14 @@
     "demon": "Tartarus",
     "position": 128,
     "requirement": 64,
+    "player": "Gd Waffled",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 128,
+    "requirement": 64,
     "player": "[FOWL] plazma",
     "progress": 98
   },
@@ -69276,7 +69348,7 @@
     "demon": "Trickshot",
     "position": 132,
     "requirement": 100,
-    "player": "cobblestone",
+    "player": "[j] cobblestone",
     "progress": 100
   },
   {
@@ -83580,7 +83652,7 @@
     "demon": "Oblivion",
     "position": 141,
     "requirement": 72,
-    "player": "cobblestone",
+    "player": "[j] cobblestone",
     "progress": 100
   },
   {
@@ -89124,6 +89196,14 @@
     "demon": "Terminal Rampancy",
     "position": 145,
     "requirement": 73,
+    "player": "[!MUTE] Vink",
+    "progress": 100
+  },
+  {
+    "demon_id": 497,
+    "demon": "Terminal Rampancy",
+    "position": 145,
+    "requirement": 73,
     "player": "kedi",
     "progress": 97
   },
@@ -91205,6 +91285,14 @@
     "position": 146,
     "requirement": 63,
     "player": "TableStable1",
+    "progress": 100
+  },
+  {
+    "demon_id": 393,
+    "demon": "Verdant Landscape",
+    "position": 146,
+    "requirement": 63,
+    "player": "ChaosBlitz404",
     "progress": 100
   },
   {
@@ -96909,6 +96997,14 @@
     "position": 150,
     "requirement": 83,
     "player": "Sklork",
+    "progress": 100
+  },
+  {
+    "demon_id": 475,
+    "demon": "UNKNOWN",
+    "position": 150,
+    "requirement": 83,
+    "player": "Aluso",
     "progress": 100
   },
   {

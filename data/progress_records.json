@@ -1292,6 +1292,14 @@
     "demon": "Kyouki",
     "position": 35,
     "requirement": 72,
+    "player": "[OBCD] Oblivionus",
+    "progress": 98
+  },
+  {
+    "demon_id": 468,
+    "demon": "Kyouki",
+    "position": 35,
+    "requirement": 72,
     "player": "[EZ] AleZiniX",
     "progress": 97
   },
@@ -1382,14 +1390,6 @@
     "requirement": 72,
     "player": "Rodri36xD6",
     "progress": 82
-  },
-  {
-    "demon_id": 468,
-    "demon": "Kyouki",
-    "position": 35,
-    "requirement": 72,
-    "player": "[OBCD] Oblivionus",
-    "progress": 81
   },
   {
     "demon_id": 468,
@@ -1925,6 +1925,14 @@
     "position": 42,
     "requirement": 75,
     "player": "rgaix6fm",
+    "progress": 83
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "Ermasnat",
     "progress": 83
   },
   {
@@ -3324,6 +3332,14 @@
     "demon": "The Salt Factory",
     "position": 53,
     "requirement": 66,
+    "player": "CrasherNova",
+    "progress": 73
+  },
+  {
+    "demon_id": 655,
+    "demon": "The Salt Factory",
+    "position": 53,
+    "requirement": 66,
     "player": "[gmccl] craig0",
     "progress": 68
   },
@@ -3405,6 +3421,14 @@
     "position": 60,
     "requirement": 68,
     "player": "chandelle",
+    "progress": 72
+  },
+  {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 60,
+    "requirement": 68,
+    "player": "fxpusphire",
     "progress": 72
   },
   {
