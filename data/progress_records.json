@@ -125,7 +125,7 @@
     "position": 8,
     "requirement": 68,
     "player": "[HERVE] Cryostazz",
-    "progress": 73
+    "progress": 86
   },
   {
     "demon_id": 671,
@@ -1516,8 +1516,24 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "Slaylarius",
+    "progress": 95
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "woolfys",
     "progress": 95
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "lonex",
+    "progress": 94
   },
   {
     "demon_id": 380,
@@ -1646,14 +1662,6 @@
     "requirement": 75,
     "player": "nqlol",
     "progress": 91
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
-    "player": "[Ñ] Freikz",
-    "progress": 90
   },
   {
     "demon_id": 380,
@@ -1885,6 +1893,14 @@
     "position": 42,
     "requirement": 75,
     "player": "hammy",
+    "progress": 84
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "Whiteoff",
     "progress": 84
   },
   {
@@ -3440,6 +3456,22 @@
     "progress": 71
   },
   {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 60,
+    "requirement": 68,
+    "player": "cryomea",
+    "progress": 70
+  },
+  {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 60,
+    "requirement": 68,
+    "player": "[UMA] ev.rus",
+    "progress": 70
+  },
+  {
     "demon_id": 739,
     "demon": "Shadow Of The Past",
     "position": 61,
@@ -3944,6 +3976,14 @@
     "progress": 76
   },
   {
+    "demon_id": 681,
+    "demon": "Fracture",
+    "position": 73,
+    "requirement": 66,
+    "player": "peekingurangle",
+    "progress": 85
+  },
+  {
     "demon_id": 464,
     "demon": "poocubed",
     "position": 74,
@@ -4189,6 +4229,22 @@
     "position": 74,
     "requirement": 66,
     "player": "jackf",
+    "progress": 71
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "Jytr",
+    "progress": 71
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "JohnHorse",
     "progress": 71
   },
   {
@@ -4974,6 +5030,14 @@
     "requirement": 66,
     "player": "zDusti",
     "progress": 71
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 86,
+    "requirement": 66,
+    "player": "PlayboiMalin",
+    "progress": 70
   },
   {
     "demon_id": 630,
