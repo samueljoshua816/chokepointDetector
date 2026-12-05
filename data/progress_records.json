@@ -2100,14 +2100,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "chaseqwe",
-    "progress": 81
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "Pluto",
     "progress": 81
   },
@@ -2693,6 +2685,14 @@
     "position": 42,
     "requirement": 75,
     "player": "JPlonk_",
+    "progress": 75
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "cjdave",
     "progress": 75
   },
   {

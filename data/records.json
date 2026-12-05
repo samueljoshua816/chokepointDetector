@@ -9980,6 +9980,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "zLGsuS",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ainiru",
     "progress": 98
   },
@@ -10612,14 +10620,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "chaseqwe",
-    "progress": 81
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "Pluto",
     "progress": 81
   },
@@ -11205,6 +11205,14 @@
     "position": 42,
     "requirement": 75,
     "player": "JPlonk_",
+    "progress": 75
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "cjdave",
     "progress": 75
   },
   {
@@ -20325,6 +20333,14 @@
     "position": 67,
     "requirement": 64,
     "player": "TB4727",
+    "progress": 100
+  },
+  {
+    "demon_id": 705,
+    "demon": "NervHell",
+    "position": 67,
+    "requirement": 64,
+    "player": "Kroks",
     "progress": 100
   },
   {
@@ -30372,6 +30388,14 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
+    "player": "[MONDÁ] Staixz",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
     "player": "[SEREK] gotsmile",
     "progress": 91
   },
@@ -33253,6 +33277,14 @@
     "position": 86,
     "requirement": 66,
     "player": "Maciejeczka",
+    "progress": 100
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 86,
+    "requirement": 66,
+    "player": "[didy] monodynamics",
     "progress": 100
   },
   {
@@ -39540,6 +39572,22 @@
     "demon": "Solar Flare",
     "position": 92,
     "requirement": 69,
+    "player": "Soletti",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 92,
+    "requirement": 69,
+    "player": "CZOPIKS",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 92,
+    "requirement": 69,
     "player": "[GFSM] Sfan",
     "progress": 92
   },
@@ -43277,6 +43325,14 @@
     "position": 96,
     "requirement": 66,
     "player": "Tired",
+    "progress": 100
+  },
+  {
+    "demon_id": 606,
+    "demon": "Collapse",
+    "position": 96,
+    "requirement": 66,
+    "player": "LogDog13",
     "progress": 100
   },
   {
@@ -49732,6 +49788,14 @@
     "demon": "Climax",
     "position": 109,
     "requirement": 70,
+    "player": "샤인",
+    "progress": 100
+  },
+  {
+    "demon_id": 540,
+    "demon": "Climax",
+    "position": 109,
+    "requirement": 70,
     "player": "[BLKHL] LightBulb",
     "progress": 95
   },
@@ -53996,6 +54060,14 @@
     "demon": "TrakineS",
     "position": 119,
     "requirement": 77,
+    "player": "[YAHO] Erixen",
+    "progress": 100
+  },
+  {
+    "demon_id": 676,
+    "demon": "TrakineS",
+    "position": 119,
+    "requirement": 77,
     "player": "[MOON] rakhwomaninov",
     "progress": 84
   },
@@ -55685,6 +55757,14 @@
     "position": 123,
     "requirement": 100,
     "player": "[HOLA] zesorque1",
+    "progress": 100
+  },
+  {
+    "demon_id": 675,
+    "demon": "Diabolic ClubStep",
+    "position": 123,
+    "requirement": 100,
+    "player": "Saturny",
     "progress": 100
   },
   {
@@ -58349,6 +58429,14 @@
     "position": 126,
     "requirement": 68,
     "player": "[CARL] Staticon",
+    "progress": 100
+  },
+  {
+    "demon_id": 349,
+    "demon": "Sonic Wave Infinity",
+    "position": 126,
+    "requirement": 68,
+    "player": "el1ot",
     "progress": 100
   },
   {
@@ -69965,6 +70053,14 @@
     "position": 132,
     "requirement": 100,
     "player": "Emrauld",
+    "progress": 100
+  },
+  {
+    "demon_id": 687,
+    "demon": "Trickshot",
+    "position": 132,
+    "requirement": 100,
+    "player": "DarkTD",
     "progress": 100
   },
   {
@@ -88596,6 +88692,14 @@
     "demon": "ATOMIC CANNON Mk III",
     "position": 144,
     "requirement": 66,
+    "player": "CraZDemonX",
+    "progress": 100
+  },
+  {
+    "demon_id": 568,
+    "demon": "ATOMIC CANNON Mk III",
+    "position": 144,
+    "requirement": 66,
     "player": "[COMET] sock",
     "progress": 78
   },
@@ -97221,6 +97325,14 @@
     "position": 150,
     "requirement": 83,
     "player": "Aluso",
+    "progress": 100
+  },
+  {
+    "demon_id": 475,
+    "demon": "UNKNOWN",
+    "position": 150,
+    "requirement": 83,
+    "player": "Froggey",
     "progress": 100
   },
   {
