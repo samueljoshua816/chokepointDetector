@@ -84,7 +84,7 @@
     "demon": "Tidal Wave",
     "position": 7,
     "requirement": 72,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 81
   },
   {
@@ -372,7 +372,7 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "[RENT] Snale Lorde",
+    "player": "Blockey2009",
     "progress": 75
   },
   {
@@ -2364,6 +2364,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "pepsi4412",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "Nyxi",
     "progress": 79
   },
@@ -2516,7 +2524,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "aden5674",
+    "player": "[CBD] aden5674",
     "progress": 76
   },
   {
@@ -3044,7 +3052,7 @@
     "demon": "Sakupen Circles",
     "position": 51,
     "requirement": 69,
-    "player": "[CBD] Kiysa",
+    "player": "[CBFA] Kiysa",
     "progress": 82
   },
   {

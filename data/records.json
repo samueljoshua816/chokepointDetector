@@ -212,7 +212,7 @@
     "demon": "Tidal Wave",
     "position": 7,
     "requirement": 72,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 81
   },
   {
@@ -484,7 +484,7 @@
     "demon": "Quanteuse processing",
     "position": 12,
     "requirement": 60,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -1412,7 +1412,7 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "[RENT] Snale Lorde",
+    "player": "Blockey2009",
     "progress": 75
   },
   {
@@ -3532,7 +3532,7 @@
     "demon": "Acheron",
     "position": 29,
     "requirement": 70,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -4516,7 +4516,7 @@
     "demon": "Spectre",
     "position": 31,
     "requirement": 75,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -6236,7 +6236,7 @@
     "demon": "Kyouki",
     "position": 35,
     "requirement": 72,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -7124,6 +7124,14 @@
     "demon": "Thinking Space II",
     "position": 41,
     "requirement": 74,
+    "player": "[MOON] veyra",
+    "progress": 100
+  },
+  {
+    "demon_id": 733,
+    "demon": "Thinking Space II",
+    "position": 41,
+    "requirement": 74,
     "player": "[HRYZ] zabakovnik",
     "progress": 87
   },
@@ -7908,7 +7916,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[HELLA] Fafnir",
+    "player": "[ALÈS] xywix",
     "progress": 100
   },
   {
@@ -7940,7 +7948,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -8676,7 +8684,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -9492,7 +9500,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
     "progress": 100
   },
   {
@@ -10900,6 +10908,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "pepsi4412",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "Nyxi",
     "progress": 79
   },
@@ -11052,7 +11068,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "aden5674",
+    "player": "[CBD] aden5674",
     "progress": 76
   },
   {
@@ -11996,7 +12012,7 @@
     "demon": "KOCMOC",
     "position": 44,
     "requirement": 73,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -13588,7 +13604,7 @@
     "demon": "zorin",
     "position": 47,
     "requirement": 62,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -13620,7 +13636,7 @@
     "demon": "Prismline",
     "position": 48,
     "requirement": 71,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -14276,7 +14292,7 @@
     "demon": "BASSLINE JUNKIE",
     "position": 50,
     "requirement": 71,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -15988,7 +16004,7 @@
     "demon": "Sakupen Circles",
     "position": 51,
     "requirement": 69,
-    "player": "[CBD] Kiysa",
+    "player": "[CBFA] Kiysa",
     "progress": 82
   },
   {
@@ -17028,7 +17044,7 @@
     "demon": "Bellatrix",
     "position": 59,
     "requirement": 68,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -17132,7 +17148,7 @@
     "demon": "Snowbound",
     "position": 60,
     "requirement": 68,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -17932,7 +17948,7 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -19396,7 +19412,7 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
     "progress": 100
   },
   {
@@ -20349,6 +20365,14 @@
     "position": 67,
     "requirement": 64,
     "player": "TB4727",
+    "progress": 100
+  },
+  {
+    "demon_id": 705,
+    "demon": "NervHell",
+    "position": 67,
+    "requirement": 64,
+    "player": "[HOLA] DeividG",
     "progress": 100
   },
   {
@@ -23116,7 +23140,7 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -25676,7 +25700,7 @@
     "demon": "MINUSdry",
     "position": 77,
     "requirement": 75,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -26620,7 +26644,7 @@
     "demon": "The Hallucination",
     "position": 79,
     "requirement": 66,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -27556,7 +27580,7 @@
     "demon": "COMBUSTION",
     "position": 81,
     "requirement": 76,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -28652,7 +28676,7 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -32412,7 +32436,7 @@
     "demon": "Sevvend Clubstep",
     "position": 87,
     "requirement": 66,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -34516,7 +34540,7 @@
     "demon": "Edge of Destiny",
     "position": 88,
     "requirement": 73,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -34884,7 +34908,7 @@
     "demon": "Edge of Destiny",
     "position": 88,
     "requirement": 73,
-    "player": "Kappa",
+    "player": "[GOC] Kappa",
     "progress": 100
   },
   {
@@ -35260,6 +35284,14 @@
     "demon": "Haunted Ship",
     "position": 91,
     "requirement": 61,
+    "player": "[BHO] ItzMira",
+    "progress": 100
+  },
+  {
+    "demon_id": 713,
+    "demon": "Haunted Ship",
+    "position": 91,
+    "requirement": 61,
     "player": "dinowifawtysm",
     "progress": 77
   },
@@ -35292,7 +35324,7 @@
     "demon": "The Plunge",
     "position": 92,
     "requirement": 67,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -36725,6 +36757,14 @@
     "position": 92,
     "requirement": 67,
     "player": "[CARL] rxjn",
+    "progress": 100
+  },
+  {
+    "demon_id": 610,
+    "demon": "The Plunge",
+    "position": 92,
+    "requirement": 67,
+    "player": "[YOK] dennisgd",
     "progress": 100
   },
   {
@@ -38556,7 +38596,7 @@
     "demon": "Solar Flare",
     "position": 93,
     "requirement": 69,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -39460,7 +39500,7 @@
     "demon": "Solar Flare",
     "position": 93,
     "requirement": 69,
-    "player": "Korseee",
+    "player": "elpitucuricano",
     "progress": 100
   },
   {
@@ -39468,7 +39508,7 @@
     "demon": "Solar Flare",
     "position": 93,
     "requirement": 69,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
     "progress": 100
   },
   {
@@ -39548,7 +39588,7 @@
     "demon": "Solar Flare",
     "position": 93,
     "requirement": 69,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -41548,7 +41588,7 @@
     "demon": "LIMBO",
     "position": 95,
     "requirement": 64,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -42245,6 +42285,14 @@
     "position": 95,
     "requirement": 64,
     "player": "Dandy Chiggins",
+    "progress": 100
+  },
+  {
+    "demon_id": 467,
+    "demon": "LIMBO",
+    "position": 95,
+    "requirement": 64,
+    "player": "diamondcat11",
     "progress": 100
   },
   {
@@ -43916,7 +43964,7 @@
     "demon": "Mayhem",
     "position": 99,
     "requirement": 57,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -50948,7 +50996,15 @@
     "demon": "ORDINARY",
     "position": 111,
     "requirement": 74,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
+    "progress": 100
+  },
+  {
+    "demon_id": 579,
+    "demon": "ORDINARY",
+    "position": 111,
+    "requirement": 74,
+    "player": "Zzyzx",
     "progress": 100
   },
   {
@@ -52516,7 +52572,7 @@
     "demon": "Midnight",
     "position": 116,
     "requirement": 74,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -54324,7 +54380,7 @@
     "demon": "Between Duality",
     "position": 121,
     "requirement": 100,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -58172,7 +58228,7 @@
     "demon": "Sonic Wave Infinity",
     "position": 127,
     "requirement": 68,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -58228,7 +58284,7 @@
     "demon": "Sonic Wave Infinity",
     "position": 127,
     "requirement": 68,
-    "player": "Korseee",
+    "player": "elpitucuricano",
     "progress": 100
   },
   {
@@ -58693,6 +58749,14 @@
     "position": 127,
     "requirement": 68,
     "player": "[MONDÁ] Cabe",
+    "progress": 100
+  },
+  {
+    "demon_id": 349,
+    "demon": "Sonic Wave Infinity",
+    "position": 127,
+    "requirement": 68,
+    "player": "Knuggel",
     "progress": 100
   },
   {
@@ -60612,7 +60676,7 @@
     "demon": "Tartarus",
     "position": 129,
     "requirement": 64,
-    "player": "[HELLA] Fafnir",
+    "player": "[ALÈS] xywix",
     "progress": 100
   },
   {
@@ -65404,7 +65468,7 @@
     "demon": "Tartarus",
     "position": 129,
     "requirement": 64,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
     "progress": 100
   },
   {
@@ -66348,7 +66412,7 @@
     "demon": "Waterfall",
     "position": 130,
     "requirement": 71,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -67724,7 +67788,7 @@
     "demon": "Delta",
     "position": 132,
     "requirement": 69,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -69076,7 +69140,7 @@
     "demon": "Trickshot",
     "position": 133,
     "requirement": 100,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -69260,7 +69324,7 @@
     "demon": "Trickshot",
     "position": 133,
     "requirement": 100,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -70101,6 +70165,14 @@
     "position": 133,
     "requirement": 100,
     "player": "Adlantis",
+    "progress": 100
+  },
+  {
+    "demon_id": 687,
+    "demon": "Trickshot",
+    "position": 133,
+    "requirement": 100,
+    "player": "gmdzerox",
     "progress": 100
   },
   {
@@ -72116,7 +72188,7 @@
     "demon": "The Wonder of You",
     "position": 137,
     "requirement": 100,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -73084,7 +73156,7 @@
     "demon": "Sanctity",
     "position": 139,
     "requirement": 100,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -73372,7 +73444,7 @@
     "demon": "Sanctity",
     "position": 139,
     "requirement": 100,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
     "progress": 100
   },
   {
@@ -74140,7 +74212,7 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -76644,7 +76716,7 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
-    "player": "[HELLA] Fafnir",
+    "player": "[ALÈS] xywix",
     "progress": 100
   },
   {
@@ -77188,7 +77260,7 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -80044,7 +80116,7 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
-    "player": "Kappa",
+    "player": "[GOC] Kappa",
     "progress": 100
   },
   {
@@ -80340,7 +80412,7 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
-    "player": "HexzGMD",
+    "player": "[BWMA] HexzGMD",
     "progress": 100
   },
   {
@@ -81084,14 +81156,6 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
-    "player": "GD_kid(NL)",
-    "progress": 100
-  },
-  {
-    "demon_id": 274,
-    "demon": "The Golden",
-    "position": 140,
-    "requirement": 72,
     "player": "slimycog72",
     "progress": 100
   },
@@ -81404,7 +81468,7 @@
     "demon": "Oblivion",
     "position": 142,
     "requirement": 72,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -84516,7 +84580,7 @@
     "demon": "Oblivion",
     "position": 142,
     "requirement": 72,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -85932,14 +85996,6 @@
     "demon": "Oblivion",
     "position": 142,
     "requirement": 72,
-    "player": "GD_kid(NL)",
-    "progress": 100
-  },
-  {
-    "demon_id": 425,
-    "demon": "Oblivion",
-    "position": 142,
-    "requirement": 72,
     "player": "frust",
     "progress": 100
   },
@@ -86132,7 +86188,7 @@
     "demon": "Oblivion",
     "position": 142,
     "requirement": 72,
-    "player": "Kappa",
+    "player": "[GOC] Kappa",
     "progress": 100
   },
   {
@@ -87788,7 +87844,7 @@
     "demon": "NETWORK",
     "position": 144,
     "requirement": 76,
-    "player": "[BHO] Opera",
+    "player": "[BHO] fusion425",
     "progress": 100
   },
   {
@@ -91876,7 +91932,7 @@
     "demon": "Levigo",
     "position": 148,
     "requirement": 100,
-    "player": "[아기엔더맨] karkito",
+    "player": "[gmccl] karkito",
     "progress": 100
   },
   {
@@ -92077,6 +92133,14 @@
     "position": 148,
     "requirement": 100,
     "player": "Fizzlen",
+    "progress": 100
+  },
+  {
+    "demon_id": 665,
+    "demon": "Levigo",
+    "position": 148,
+    "requirement": 100,
+    "player": "CoJong",
     "progress": 100
   },
   {
