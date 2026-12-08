@@ -10052,6 +10052,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[GOC] Kappa",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "zLGsuS",
     "progress": 100
   },
@@ -10733,6 +10741,14 @@
     "position": 42,
     "requirement": 75,
     "player": "Jetts",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "MDH",
     "progress": 81
   },
   {
@@ -16116,6 +16132,14 @@
     "demon": "Sakupen Circles",
     "position": 52,
     "requirement": 69,
+    "player": "[BWMA] HexzGMD",
+    "progress": 100
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 52,
+    "requirement": 69,
     "player": "[CBFA] Kiysa",
     "progress": 82
   },
@@ -19524,6 +19548,14 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
+    "player": "CrispyKey",
+    "progress": 100
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
     "player": "Zwariowany Wojtek",
     "progress": 97
   },
@@ -21365,6 +21397,14 @@
     "position": 70,
     "requirement": 57,
     "player": "[YOK] dennisgd",
+    "progress": 100
+  },
+  {
+    "demon_id": 667,
+    "demon": "Voltage",
+    "position": 70,
+    "requirement": 57,
+    "player": "[GTS] Sharkified",
     "progress": 100
   },
   {
@@ -24469,6 +24509,14 @@
     "position": 74,
     "requirement": 66,
     "player": "vVoid",
+    "progress": 66
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "GamerAJG",
     "progress": 66
   },
   {
@@ -30620,6 +30668,14 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
+    "player": "[FAX] Zoink Doink",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
     "player": "[STACK] talbo",
     "progress": 100
   },
@@ -30645,14 +30701,6 @@
     "position": 82,
     "requirement": 70,
     "player": "[SEREK] gotsmile",
-    "progress": 91
-  },
-  {
-    "demon_id": 496,
-    "demon": "Saul Goodman",
-    "position": 82,
-    "requirement": 70,
-    "player": "[FAX] Zoink Doink",
     "progress": 91
   },
   {
@@ -46493,6 +46541,14 @@
     "position": 104,
     "requirement": 57,
     "player": "[IH82P] Sneaky_",
+    "progress": 100
+  },
+  {
+    "demon_id": 712,
+    "demon": "Make Paul Dance",
+    "position": 104,
+    "requirement": 57,
+    "player": "[STACK] Cyzyex",
     "progress": 100
   },
   {
@@ -65796,6 +65852,22 @@
     "demon": "Tartarus",
     "position": 129,
     "requirement": 64,
+    "player": "DemoXD",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 129,
+    "requirement": 64,
+    "player": "[!MUTE] Vink",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 129,
+    "requirement": 64,
     "player": "Takos",
     "progress": 100
   },
@@ -81429,6 +81501,14 @@
     "position": 140,
     "requirement": 72,
     "player": "Korixu",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 140,
+    "requirement": 72,
+    "player": "Berbest",
     "progress": 100
   },
   {

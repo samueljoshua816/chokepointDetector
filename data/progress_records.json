@@ -2172,6 +2172,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "MDH",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ItzQueney",
     "progress": 80
   },
@@ -4360,6 +4368,14 @@
     "progress": 66
   },
   {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "GamerAJG",
+    "progress": 66
+  },
+  {
     "demon_id": 683,
     "demon": "Calibrate",
     "position": 76,
@@ -4629,14 +4645,6 @@
     "position": 82,
     "requirement": 70,
     "player": "[SEREK] gotsmile",
-    "progress": 91
-  },
-  {
-    "demon_id": 496,
-    "demon": "Saul Goodman",
-    "position": 82,
-    "requirement": 70,
-    "player": "[FAX] Zoink Doink",
     "progress": 91
   },
   {
