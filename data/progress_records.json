@@ -380,14 +380,6 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "Blockey2009",
-    "progress": 75
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 20,
-    "requirement": 63,
     "player": "parker",
     "progress": 72
   },
@@ -598,14 +590,6 @@
     "requirement": 37,
     "player": "[888] spoof",
     "progress": 38
-  },
-  {
-    "demon_id": 613,
-    "demon": "andromeda",
-    "position": 23,
-    "requirement": 66,
-    "player": "Eban Parksa",
-    "progress": 99
   },
   {
     "demon_id": 613,
@@ -2846,14 +2830,6 @@
     "requirement": 73,
     "player": "Orgen",
     "progress": 86
-  },
-  {
-    "demon_id": 501,
-    "demon": "KOCMOC",
-    "position": 44,
-    "requirement": 73,
-    "player": "Tïpower",
-    "progress": 82
   },
   {
     "demon_id": 501,

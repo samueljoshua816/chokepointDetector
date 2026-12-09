@@ -1388,6 +1388,14 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
+    "player": "Blockey2009",
+    "progress": 100
+  },
+  {
+    "demon_id": 428,
+    "demon": "Silent clubstep",
+    "position": 20,
+    "requirement": 63,
     "player": "Chiikawa",
     "progress": 78
   },
@@ -1414,14 +1422,6 @@
     "requirement": 63,
     "player": "Sameh.444",
     "progress": 76
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 20,
-    "requirement": 63,
-    "player": "Blockey2009",
-    "progress": 75
   },
   {
     "demon_id": 428,
@@ -2044,7 +2044,7 @@
     "demon": "andromeda",
     "position": 23,
     "requirement": 66,
-    "player": "Tunax",
+    "player": "Eban Parksa",
     "progress": 100
   },
   {
@@ -2052,8 +2052,8 @@
     "demon": "andromeda",
     "position": 23,
     "requirement": 66,
-    "player": "Eban Parksa",
-    "progress": 99
+    "player": "Tunax",
+    "progress": 100
   },
   {
     "demon_id": 613,
@@ -12436,16 +12436,24 @@
     "demon": "KOCMOC",
     "position": 44,
     "requirement": 73,
-    "player": "Orgen",
-    "progress": 86
+    "player": "Tïpower",
+    "progress": 100
   },
   {
     "demon_id": 501,
     "demon": "KOCMOC",
     "position": 44,
     "requirement": 73,
-    "player": "Tïpower",
-    "progress": 82
+    "player": "[SELL] Harhir",
+    "progress": 100
+  },
+  {
+    "demon_id": 501,
+    "demon": "KOCMOC",
+    "position": 44,
+    "requirement": 73,
+    "player": "Orgen",
+    "progress": 86
   },
   {
     "demon_id": 501,
@@ -19548,6 +19556,14 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
+    "player": "[TCD] Diamond",
+    "progress": 100
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
     "player": "CrispyKey",
     "progress": 100
   },
@@ -20029,6 +20045,14 @@
     "position": 64,
     "requirement": 90,
     "player": "[ЗСУ] kloone",
+    "progress": 100
+  },
+  {
+    "demon_id": 663,
+    "demon": "Through The Gates",
+    "position": 64,
+    "requirement": 90,
+    "player": "nile64",
     "progress": 100
   },
   {
@@ -30700,6 +30724,14 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
+    "player": "[DTC] Teno",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
     "player": "[SEREK] gotsmile",
     "progress": 91
   },
@@ -31037,6 +31069,14 @@
     "position": 84,
     "requirement": 76,
     "player": "[ЗСУ] kloone",
+    "progress": 100
+  },
+  {
+    "demon_id": 684,
+    "demon": "BRITNEY NO SCLEARS",
+    "position": 84,
+    "requirement": 76,
+    "player": "[MEALY] LAMINGTON",
     "progress": 100
   },
   {
@@ -39949,6 +39989,14 @@
     "position": 93,
     "requirement": 69,
     "player": "CZOPIKS",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 93,
+    "requirement": 69,
+    "player": "Nequit",
     "progress": 100
   },
   {
@@ -54669,6 +54717,14 @@
     "position": 121,
     "requirement": 100,
     "player": "[gmccl] karkito",
+    "progress": 100
+  },
+  {
+    "demon_id": 690,
+    "demon": "Between Duality",
+    "position": 121,
+    "requirement": 100,
+    "player": "maxyop3",
     "progress": 100
   },
   {
@@ -87436,6 +87492,22 @@
     "demon": "Oblivion",
     "position": 142,
     "requirement": 72,
+    "player": "Jmg",
+    "progress": 100
+  },
+  {
+    "demon_id": 425,
+    "demon": "Oblivion",
+    "position": 142,
+    "requirement": 72,
+    "player": "[HOLA] Zulas",
+    "progress": 100
+  },
+  {
+    "demon_id": 425,
+    "demon": "Oblivion",
+    "position": 142,
+    "requirement": 72,
     "player": "otchim darosiwa",
     "progress": 94
   },
@@ -89189,6 +89261,14 @@
     "position": 145,
     "requirement": 66,
     "player": "CraZDemonX",
+    "progress": 100
+  },
+  {
+    "demon_id": 568,
+    "demon": "ATOMIC CANNON Mk III",
+    "position": 145,
+    "requirement": 66,
+    "player": "TheCreature",
     "progress": 100
   },
   {
