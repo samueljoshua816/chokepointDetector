@@ -656,6 +656,14 @@
     "progress": 85
   },
   {
+    "demon_id": 602,
+    "demon": "Anathema",
+    "position": 24,
+    "requirement": 77,
+    "player": "[didy] monodynamics",
+    "progress": 81
+  },
+  {
     "demon_id": 745,
     "demon": "Azure Flare",
     "position": 25,
@@ -2020,6 +2028,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "suntizy",
+    "progress": 82
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "zYosh",
     "progress": 81
   },
@@ -2125,14 +2141,6 @@
     "position": 42,
     "requirement": 75,
     "player": "xpcheese",
-    "progress": 81
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
-    "player": "suntizy",
     "progress": 81
   },
   {

@@ -882,21 +882,21 @@
     "requirement": 63
   },
   {
+    "id": 636,
+    "name": "Blood Echo",
+    "position": 148,
+    "requirement": 100
+  },
+  {
     "id": 665,
     "name": "Levigo",
-    "position": 148,
+    "position": 149,
     "requirement": 100
   },
   {
     "id": 582,
     "name": "Checked Steam",
-    "position": 149,
-    "requirement": 70
-  },
-  {
-    "id": 716,
-    "name": "Heavenly Sakupen",
     "position": 150,
-    "requirement": 100
+    "requirement": 70
   }
 ]
