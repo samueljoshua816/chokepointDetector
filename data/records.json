@@ -24292,6 +24292,14 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
+    "player": "[OBCD] Oblivionus",
+    "progress": 100
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
     "player": "Artemiy69⁩",
     "progress": 100
   },
