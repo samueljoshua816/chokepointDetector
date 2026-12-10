@@ -762,141 +762,141 @@
     "requirement": 68
   },
   {
-    "id": 747,
-    "name": "Abocto",
-    "position": 128,
-    "requirement": 100
-  },
-  {
     "id": 250,
     "name": "Tartarus",
-    "position": 129,
+    "position": 128,
     "requirement": 64
   },
   {
     "id": 595,
     "name": "Waterfall",
-    "position": 130,
+    "position": 129,
     "requirement": 71
   },
   {
     "id": 555,
     "name": "Jigsaw",
-    "position": 131,
+    "position": 130,
     "requirement": 70
   },
   {
     "id": 525,
     "name": "Delta",
-    "position": 132,
+    "position": 131,
     "requirement": 69
   },
   {
     "id": 687,
     "name": "Trickshot",
-    "position": 133,
+    "position": 132,
     "requirement": 100
   },
   {
     "id": 599,
     "name": "BPATA MPAKA",
-    "position": 134,
+    "position": 133,
     "requirement": 71
   },
   {
     "id": 738,
     "name": "blight",
-    "position": 135,
+    "position": 134,
     "requirement": 100
   },
   {
     "id": 583,
     "name": "Natural Disaster",
-    "position": 136,
+    "position": 135,
     "requirement": 71
   },
   {
     "id": 662,
     "name": "The Wonder of You",
-    "position": 137,
+    "position": 136,
     "requirement": 100
   },
   {
     "id": 678,
     "name": "Dualist",
-    "position": 138,
+    "position": 137,
     "requirement": 100
   },
   {
     "id": 710,
     "name": "Sanctity",
-    "position": 139,
+    "position": 138,
     "requirement": 100
   },
   {
     "id": 274,
     "name": "The Golden",
-    "position": 140,
+    "position": 139,
     "requirement": 72
   },
   {
     "id": 743,
     "name": "frame reframe",
-    "position": 141,
+    "position": 140,
     "requirement": 100
   },
   {
     "id": 425,
     "name": "Oblivion",
-    "position": 142,
+    "position": 141,
     "requirement": 72
   },
   {
     "id": 578,
     "name": "Viprin UFO",
-    "position": 143,
+    "position": 142,
     "requirement": 66
   },
   {
     "id": 539,
     "name": "NETWORK",
-    "position": 144,
+    "position": 143,
     "requirement": 76
   },
   {
     "id": 568,
     "name": "ATOMIC CANNON Mk III",
-    "position": 145,
+    "position": 144,
     "requirement": 66
   },
   {
     "id": 497,
     "name": "Terminal Rampancy",
-    "position": 146,
+    "position": 145,
     "requirement": 73
   },
   {
     "id": 393,
     "name": "Verdant Landscape",
-    "position": 147,
+    "position": 146,
     "requirement": 63
   },
   {
     "id": 636,
     "name": "Blood Echo",
-    "position": 148,
+    "position": 147,
     "requirement": 100
   },
   {
     "id": 665,
     "name": "Levigo",
-    "position": 149,
+    "position": 148,
     "requirement": 100
   },
   {
     "id": 582,
     "name": "Checked Steam",
-    "position": 150,
+    "position": 149,
     "requirement": 70
+  },
+  {
+    "id": 716,
+    "name": "Heavenly Sakupen",
+    "position": 150,
+    "requirement": 100
   }
 ]
