@@ -10116,6 +10116,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "MartetosTetos",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "HotSauceFear",
     "progress": 100
   },
@@ -10349,14 +10357,6 @@
     "position": 42,
     "requirement": 75,
     "player": "TrigHappy21",
-    "progress": 88
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
-    "player": "MartetosTetos",
     "progress": 88
   },
   {
@@ -12509,6 +12509,14 @@
     "position": 44,
     "requirement": 73,
     "player": "[SELL] Harhir",
+    "progress": 100
+  },
+  {
+    "demon_id": 501,
+    "demon": "KOCMOC",
+    "position": 44,
+    "requirement": 73,
+    "player": "GuitGuit",
     "progress": 100
   },
   {
@@ -17720,6 +17728,14 @@
     "progress": 70
   },
   {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 61,
+    "requirement": 68,
+    "player": "[CAFE] Calo",
+    "progress": 70
+  },
+  {
     "demon_id": 739,
     "demon": "Shadow Of The Past",
     "position": 62,
@@ -19716,6 +19732,14 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
+    "player": "ryanbcgd",
+    "progress": 89
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
     "player": "[tq] Elphelt",
     "progress": 88
   },
@@ -21261,6 +21285,14 @@
     "position": 68,
     "requirement": 68,
     "player": "[TMG] Scotchtape",
+    "progress": 100
+  },
+  {
+    "demon_id": 587,
+    "demon": "KOSETSU",
+    "position": 68,
+    "requirement": 68,
+    "player": "Iva",
     "progress": 100
   },
   {
@@ -24557,6 +24589,14 @@
     "position": 74,
     "requirement": 66,
     "player": "galagzee",
+    "progress": 78
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "[nik] kolip",
     "progress": 78
   },
   {
@@ -33900,6 +33940,14 @@
     "demon": "Sevvend Clubstep",
     "position": 87,
     "requirement": 66,
+    "player": "zGamerdude",
+    "progress": 100
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 87,
+    "requirement": 66,
     "player": "[j] Chaos",
     "progress": 89
   },
@@ -40269,6 +40317,14 @@
     "position": 93,
     "requirement": 69,
     "player": "Nequit",
+    "progress": 100
+  },
+  {
+    "demon_id": 495,
+    "demon": "Solar Flare",
+    "position": 93,
+    "requirement": 69,
+    "player": "GMDCOLA",
     "progress": 100
   },
   {
@@ -50565,6 +50621,14 @@
     "position": 110,
     "requirement": 70,
     "player": "[CARL] Staticon",
+    "progress": 100
+  },
+  {
+    "demon_id": 540,
+    "demon": "Climax",
+    "position": 110,
+    "requirement": 70,
+    "player": "white",
     "progress": 100
   },
   {
@@ -66316,6 +66380,22 @@
     "demon": "Tartarus",
     "position": 128,
     "requirement": 64,
+    "player": "KalZyx",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 128,
+    "requirement": 64,
+    "player": "eren58",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 128,
+    "requirement": 64,
     "player": "ICG64W",
     "progress": 100
   },
@@ -67772,6 +67852,14 @@
     "demon": "Waterfall",
     "position": 129,
     "requirement": 71,
+    "player": "scopesthecaverat",
+    "progress": 100
+  },
+  {
+    "demon_id": 595,
+    "demon": "Waterfall",
+    "position": 129,
+    "requirement": 71,
     "player": "[PATU] Sisa",
     "progress": 77
   },
@@ -68485,6 +68573,14 @@
     "position": 130,
     "requirement": 70,
     "player": "[EGIRL] Bob Tahiti",
+    "progress": 100
+  },
+  {
+    "demon_id": 555,
+    "demon": "Jigsaw",
+    "position": 130,
+    "requirement": 70,
+    "player": "V1zeth [RSG]",
     "progress": 100
   },
   {
@@ -70989,6 +71085,14 @@
     "position": 132,
     "requirement": 100,
     "player": "[MEDAL] hundeguten",
+    "progress": 100
+  },
+  {
+    "demon_id": 687,
+    "demon": "Trickshot",
+    "position": 132,
+    "requirement": 100,
+    "player": "Eplesmak33",
     "progress": 100
   },
   {
@@ -92717,6 +92821,14 @@
     "position": 146,
     "requirement": 63,
     "player": "[HOLA] DrexX16",
+    "progress": 100
+  },
+  {
+    "demon_id": 393,
+    "demon": "Verdant Landscape",
+    "position": 146,
+    "requirement": 63,
+    "player": "[STACK] talbo",
     "progress": 100
   },
   {

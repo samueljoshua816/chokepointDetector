@@ -1716,14 +1716,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "MartetosTetos",
-    "progress": 88
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "Subez",
     "progress": 87
   },
@@ -3528,6 +3520,14 @@
     "progress": 70
   },
   {
+    "demon_id": 658,
+    "demon": "Snowbound",
+    "position": 61,
+    "requirement": 68,
+    "player": "[CAFE] Calo",
+    "progress": 70
+  },
+  {
     "demon_id": 739,
     "demon": "Shadow Of The Past",
     "position": 62,
@@ -3566,6 +3566,14 @@
     "requirement": 71,
     "player": "[USSR] Resurgent",
     "progress": 92
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
+    "player": "ryanbcgd",
+    "progress": 89
   },
   {
     "demon_id": 379,
@@ -4197,6 +4205,14 @@
     "position": 74,
     "requirement": 66,
     "player": "galagzee",
+    "progress": 78
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "[nik] kolip",
     "progress": 78
   },
   {
