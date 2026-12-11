@@ -564,34 +564,34 @@
     "requirement": 60
   },
   {
+    "id": 439,
+    "name": "Mayhem",
+    "position": 95,
+    "requirement": 57
+  },
+  {
     "id": 467,
     "name": "LIMBO",
-    "position": 95,
+    "position": 96,
     "requirement": 64
   },
   {
     "id": 511,
     "name": "Codependence",
-    "position": 96,
+    "position": 97,
     "requirement": 78
   },
   {
     "id": 606,
     "name": "Collapse",
-    "position": 97,
+    "position": 98,
     "requirement": 66
   },
   {
     "id": 551,
     "name": "Belladonna",
-    "position": 98,
-    "requirement": 70
-  },
-  {
-    "id": 439,
-    "name": "Mayhem",
     "position": 99,
-    "requirement": 57
+    "requirement": 70
   },
   {
     "id": 672,
