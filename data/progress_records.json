@@ -2188,14 +2188,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "agar33",
-    "progress": 80
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "AxolotlW",
     "progress": 80
   },
@@ -2428,7 +2420,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 78
   },
   {

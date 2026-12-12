@@ -10836,14 +10836,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "agar33",
-    "progress": 80
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "AxolotlW",
     "progress": 80
   },
@@ -11076,7 +11068,7 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 78
   },
   {
@@ -28940,7 +28932,7 @@
     "demon": "COMBUSTION",
     "position": 81,
     "requirement": 76,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 100
   },
   {
@@ -30916,6 +30908,14 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
+    "player": "[4MO] itzdony",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
     "player": "W1lfyyy",
     "progress": 100
   },
@@ -32796,7 +32796,7 @@
     "demon": "Sevvend Clubstep",
     "position": 87,
     "requirement": 66,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 100
   },
   {
@@ -33845,6 +33845,14 @@
     "position": 87,
     "requirement": 66,
     "player": "NoCuBbe4",
+    "progress": 100
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 87,
+    "requirement": 66,
+    "player": "zlayse",
     "progress": 100
   },
   {
@@ -53276,7 +53284,7 @@
     "demon": "Midnight",
     "position": 116,
     "requirement": 74,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 100
   },
   {
@@ -66364,7 +66372,7 @@
     "demon": "Tartarus",
     "position": 128,
     "requirement": 64,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 100
   },
   {
@@ -70388,7 +70396,7 @@
     "demon": "Trickshot",
     "position": 132,
     "requirement": 100,
-    "player": "[COMET] zoe",
+    "player": "[COMET] remy",
     "progress": 100
   },
   {
@@ -82109,6 +82117,14 @@
     "position": 139,
     "requirement": 72,
     "player": "slimycog72",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 139,
+    "requirement": 72,
+    "player": "el1ot",
     "progress": 100
   },
   {
