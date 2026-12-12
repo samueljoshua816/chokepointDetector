@@ -244,6 +244,14 @@
     "demon": "Nullscapes",
     "position": 11,
     "requirement": 68,
+    "player": "mcrawford001",
+    "progress": 70
+  },
+  {
+    "demon_id": 589,
+    "demon": "Nullscapes",
+    "position": 11,
+    "requirement": 68,
     "player": "Jels",
     "progress": 69
   },
@@ -284,14 +292,6 @@
     "demon": "Every End",
     "position": 15,
     "requirement": 67,
-    "player": "Kiruu",
-    "progress": 99
-  },
-  {
-    "demon_id": 620,
-    "demon": "Every End",
-    "position": 15,
-    "requirement": 67,
     "player": "Cymmas",
     "progress": 87
   },
@@ -326,6 +326,14 @@
     "requirement": 67,
     "player": "plepbep60",
     "progress": 71
+  },
+  {
+    "demon_id": 669,
+    "demon": "Ashley Wave Trials",
+    "position": 16,
+    "requirement": 77,
+    "player": "Brian_Cheese",
+    "progress": 78
   },
   {
     "demon_id": 669,
@@ -2260,6 +2268,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[j] JV",
+    "progress": 80
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "OneAlphaHelix",
     "progress": 79
   },
@@ -3180,14 +3196,6 @@
     "demon": "Sakupen Circles",
     "position": 52,
     "requirement": 69,
-    "player": "CrimsonRedVermillion",
-    "progress": 71
-  },
-  {
-    "demon_id": 391,
-    "demon": "Sakupen Circles",
-    "position": 52,
-    "requirement": 69,
     "player": "bartolini3",
     "progress": 70
   },
@@ -3736,6 +3744,14 @@
     "progress": 74
   },
   {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
+    "player": "[TTG] strawberry",
+    "progress": 74
+  },
+  {
     "demon_id": 663,
     "demon": "Through The Gates",
     "position": 64,
@@ -3998,14 +4014,6 @@
     "requirement": 73,
     "player": "[BEAVR] cats1077",
     "progress": 89
-  },
-  {
-    "demon_id": 642,
-    "demon": "Loops of Fury",
-    "position": 72,
-    "requirement": 73,
-    "player": "[UK] CrystalGD",
-    "progress": 78
   },
   {
     "demon_id": 642,
@@ -4277,6 +4285,14 @@
     "position": 74,
     "requirement": 66,
     "player": "[COMET] Lemon!",
+    "progress": 75
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 74,
+    "requirement": 66,
+    "player": "30LevelUp",
     "progress": 75
   },
   {
