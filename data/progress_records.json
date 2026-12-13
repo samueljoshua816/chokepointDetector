@@ -264,14 +264,6 @@
     "progress": 95
   },
   {
-    "demon_id": 660,
-    "demon": "Quanteuse processing",
-    "position": 12,
-    "requirement": 60,
-    "player": "lua",
-    "progress": 89
-  },
-  {
     "demon_id": 594,
     "demon": "BOOBAWAMBA",
     "position": 13,
@@ -326,6 +318,14 @@
     "requirement": 67,
     "player": "plepbep60",
     "progress": 71
+  },
+  {
+    "demon_id": 669,
+    "demon": "Ashley Wave Trials",
+    "position": 16,
+    "requirement": 77,
+    "player": "[COMET] Kaza",
+    "progress": 86
   },
   {
     "demon_id": 669,
@@ -420,6 +420,14 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
+    "player": "[SDF] ioi890",
+    "progress": 71
+  },
+  {
+    "demon_id": 428,
+    "demon": "Silent clubstep",
+    "position": 20,
+    "requirement": 63,
     "player": "[FLEUR] DraxitIII",
     "progress": 67
   },
@@ -461,14 +469,6 @@
     "position": 20,
     "requirement": 63,
     "player": "TrollFaceGaming",
-    "progress": 65
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 20,
-    "requirement": 63,
-    "player": "[SDF] ioi890",
     "progress": 65
   },
   {
@@ -726,6 +726,14 @@
     "requirement": 67,
     "player": "Imbeemed",
     "progress": 70
+  },
+  {
+    "demon_id": 486,
+    "demon": "Avernus",
+    "position": 27,
+    "requirement": 67,
+    "player": "Bokash",
+    "progress": 69
   },
   {
     "demon_id": 715,
@@ -4093,14 +4101,6 @@
     "position": 74,
     "requirement": 66,
     "player": "Nightmarri",
-    "progress": 91
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 74,
-    "requirement": 66,
-    "player": "[RIVER] Cclixgd",
     "progress": 91
   },
   {
