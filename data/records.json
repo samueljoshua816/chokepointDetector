@@ -1476,6 +1476,14 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
+    "player": "withet",
+    "progress": 72
+  },
+  {
+    "demon_id": 428,
+    "demon": "Silent clubstep",
+    "position": 20,
+    "requirement": 63,
     "player": "dewbbs",
     "progress": 71
   },
@@ -1557,14 +1565,6 @@
     "position": 20,
     "requirement": 63,
     "player": "[BUDDY] Ellie",
-    "progress": 65
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 20,
-    "requirement": 63,
-    "player": "withet",
     "progress": 65
   },
   {
@@ -4404,6 +4404,14 @@
     "demon": "Acheron",
     "position": 29,
     "requirement": 70,
+    "player": "Vaskiat",
+    "progress": 72
+  },
+  {
+    "demon_id": 442,
+    "demon": "Acheron",
+    "position": 29,
+    "requirement": 70,
     "player": "exsii",
     "progress": 70
   },
@@ -5405,6 +5413,14 @@
     "position": 33,
     "requirement": 75,
     "player": "Lighning05",
+    "progress": 91
+  },
+  {
+    "demon_id": 413,
+    "demon": "Abyss of Darkness",
+    "position": 33,
+    "requirement": 75,
+    "player": "pohgii",
     "progress": 91
   },
   {
@@ -11268,6 +11284,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "pontes",
+    "progress": 76
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "jilna",
     "progress": 75
   },
@@ -12597,6 +12621,14 @@
     "position": 44,
     "requirement": 73,
     "player": "Liamkn08",
+    "progress": 82
+  },
+  {
+    "demon_id": 501,
+    "demon": "KOCMOC",
+    "position": 44,
+    "requirement": 73,
+    "player": "CZOPIKS",
     "progress": 82
   },
   {
@@ -24732,7 +24764,7 @@
     "demon": "poocubed",
     "position": 74,
     "requirement": 66,
-    "player": "30LevelUp",
+    "player": "Rey Trvp",
     "progress": 75
   },
   {
@@ -29109,6 +29141,14 @@
     "position": 81,
     "requirement": 76,
     "player": "KJ8ishere",
+    "progress": 100
+  },
+  {
+    "demon_id": 526,
+    "demon": "COMBUSTION",
+    "position": 81,
+    "requirement": 76,
+    "player": "TheOblivionGD",
     "progress": 100
   },
   {
@@ -43733,6 +43773,14 @@
     "position": 97,
     "requirement": 64,
     "player": "Notaeg",
+    "progress": 100
+  },
+  {
+    "demon_id": 467,
+    "demon": "LIMBO",
+    "position": 97,
+    "requirement": 64,
+    "player": "[HOLA] neutrark",
     "progress": 100
   },
   {
@@ -66605,6 +66653,14 @@
     "position": 129,
     "requirement": 64,
     "player": "Leidro",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 129,
+    "requirement": 64,
+    "player": "[STACK] Bowanii",
     "progress": 100
   },
   {
