@@ -438,22 +438,22 @@
     "requirement": 66
   },
   {
+    "id": 683,
+    "name": "Calibrate",
+    "position": 74,
+    "requirement": 63
+  },
+  {
     "id": 464,
     "name": "poocubed",
-    "position": 74,
+    "position": 75,
     "requirement": 66
   },
   {
     "id": 748,
     "name": "Hazard Duty Pay",
-    "position": 75,
-    "requirement": 71
-  },
-  {
-    "id": 683,
-    "name": "Calibrate",
     "position": 76,
-    "requirement": 63
+    "requirement": 71
   },
   {
     "id": 487,
