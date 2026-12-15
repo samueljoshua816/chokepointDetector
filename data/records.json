@@ -6748,6 +6748,14 @@
     "demon": "Kyouki",
     "position": 35,
     "requirement": 72,
+    "player": "Gokill",
+    "progress": 100
+  },
+  {
+    "demon_id": 468,
+    "demon": "Kyouki",
+    "position": 35,
+    "requirement": 72,
     "player": "[OBCD] Oblivionus",
     "progress": 98
   },
@@ -6774,14 +6782,6 @@
     "requirement": 72,
     "player": "ZyroGama04",
     "progress": 94
-  },
-  {
-    "demon_id": 468,
-    "demon": "Kyouki",
-    "position": 35,
-    "requirement": 72,
-    "player": "Gokill",
-    "progress": 90
   },
   {
     "demon_id": 468,
@@ -10164,6 +10164,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[KTFL] Superflitzer123",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ainiru",
     "progress": 98
   },
@@ -10860,6 +10868,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[NCSC] Skyluhh72",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ItzQueney",
     "progress": 80
   },
@@ -11109,6 +11125,22 @@
     "position": 42,
     "requirement": 75,
     "player": "Nyxi",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "macadamia",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "MaksBuh",
     "progress": 79
   },
   {
@@ -12589,6 +12621,14 @@
     "position": 44,
     "requirement": 73,
     "player": "[SELL] Harhir",
+    "progress": 100
+  },
+  {
+    "demon_id": 501,
+    "demon": "KOCMOC",
+    "position": 44,
+    "requirement": 73,
+    "player": "Naiut",
     "progress": 100
   },
   {
@@ -25564,6 +25604,14 @@
     "demon": "poocubed",
     "position": 75,
     "requirement": 66,
+    "player": "xpcheese",
+    "progress": 69
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 75,
+    "requirement": 66,
     "player": "Cewz",
     "progress": 67
   },
@@ -31204,6 +31252,14 @@
     "demon": "Saul Goodman",
     "position": 82,
     "requirement": 70,
+    "player": "[RF] Trixsm",
+    "progress": 92
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
     "player": "[SEREK] gotsmile",
     "progress": 91
   },
@@ -32373,6 +32429,14 @@
     "position": 87,
     "requirement": 68,
     "player": "[ED] nootmax",
+    "progress": 100
+  },
+  {
+    "demon_id": 615,
+    "demon": "Gaggatrondra",
+    "position": 87,
+    "requirement": 68,
+    "player": "ChromeGD",
     "progress": 100
   },
   {
@@ -43845,6 +43909,14 @@
     "position": 97,
     "requirement": 64,
     "player": "[HOLA] neutrark",
+    "progress": 100
+  },
+  {
+    "demon_id": 467,
+    "demon": "LIMBO",
+    "position": 97,
+    "requirement": 64,
+    "player": "danielrks",
     "progress": 100
   },
   {
@@ -59868,6 +59940,14 @@
     "demon": "Sonic Wave Infinity",
     "position": 128,
     "requirement": 68,
+    "player": "Solisman",
+    "progress": 100
+  },
+  {
+    "demon_id": 349,
+    "demon": "Sonic Wave Infinity",
+    "position": 128,
+    "requirement": 68,
     "player": "DAST",
     "progress": 79
   },
@@ -66748,6 +66828,14 @@
     "demon": "Tartarus",
     "position": 129,
     "requirement": 64,
+    "player": "medbum",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 129,
+    "requirement": 64,
     "player": "[STACK] Bowanii",
     "progress": 100
   },
@@ -68981,6 +69069,14 @@
     "position": 131,
     "requirement": 70,
     "player": "JackAndTheSlackAndTheGeometryDash",
+    "progress": 100
+  },
+  {
+    "demon_id": 555,
+    "demon": "Jigsaw",
+    "position": 131,
+    "requirement": 70,
+    "player": "horsee",
     "progress": 100
   },
   {
@@ -71525,6 +71621,14 @@
     "position": 133,
     "requirement": 100,
     "player": "Ecl1psed",
+    "progress": 100
+  },
+  {
+    "demon_id": 687,
+    "demon": "Trickshot",
+    "position": 133,
+    "requirement": 100,
+    "player": "[KAN] Hypa",
     "progress": 100
   },
   {
@@ -82757,6 +82861,14 @@
     "position": 140,
     "requirement": 72,
     "player": "Sayuh",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 140,
+    "requirement": 72,
+    "player": "IMAX_Productions",
     "progress": 100
   },
   {

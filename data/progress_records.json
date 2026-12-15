@@ -1364,14 +1364,6 @@
     "demon": "Kyouki",
     "position": 35,
     "requirement": 72,
-    "player": "Gokill",
-    "progress": 90
-  },
-  {
-    "demon_id": 468,
-    "demon": "Kyouki",
-    "position": 35,
-    "requirement": 72,
     "player": "wWickedd",
     "progress": 90
   },
@@ -2204,6 +2196,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[NCSC] Skyluhh72",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "ItzQueney",
     "progress": 80
   },
@@ -2453,6 +2453,22 @@
     "position": 42,
     "requirement": 75,
     "player": "Nyxi",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "macadamia",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "MaksBuh",
     "progress": 79
   },
   {
@@ -4468,6 +4484,14 @@
     "demon": "poocubed",
     "position": 75,
     "requirement": 66,
+    "player": "xpcheese",
+    "progress": 69
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 75,
+    "requirement": 66,
     "player": "Cewz",
     "progress": 67
   },
@@ -4726,6 +4750,14 @@
     "requirement": 76,
     "player": "Algirdas42",
     "progress": 77
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
+    "player": "[RF] Trixsm",
+    "progress": 92
   },
   {
     "demon_id": 496,
