@@ -4892,6 +4892,14 @@
     "demon": "Menace",
     "position": 32,
     "requirement": 73,
+    "player": "SealLover",
+    "progress": 100
+  },
+  {
+    "demon_id": 577,
+    "demon": "Menace",
+    "position": 32,
+    "requirement": 73,
     "player": "[HOLA] Klopz",
     "progress": 96
   },
@@ -10164,6 +10172,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "[QUA] Girg",
+    "progress": 100
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "[KTFL] Superflitzer123",
     "progress": 100
   },
@@ -10940,14 +10956,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[QUA] Girg",
-    "progress": 80
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "[YSTA] ghostball24",
     "progress": 80
   },
@@ -11517,6 +11525,14 @@
     "position": 42,
     "requirement": 75,
     "player": "Xemispicion",
+    "progress": 75
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "[didy] Kenshi_89",
     "progress": 75
   },
   {
@@ -16405,6 +16421,14 @@
     "position": 52,
     "requirement": 69,
     "player": "НикитаТырыскин",
+    "progress": 100
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 52,
+    "requirement": 69,
+    "player": "[4MO] itzdony",
     "progress": 100
   },
   {
@@ -31245,6 +31269,14 @@
     "position": 82,
     "requirement": 70,
     "player": "[GMT] mancersito",
+    "progress": 100
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 82,
+    "requirement": 70,
+    "player": "[WAWA] el terror de las coneras",
     "progress": 100
   },
   {
@@ -66836,6 +66868,14 @@
     "demon": "Tartarus",
     "position": 129,
     "requirement": 64,
+    "player": "F1sss",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 129,
+    "requirement": 64,
     "player": "[STACK] Bowanii",
     "progress": 100
   },
@@ -73605,6 +73645,14 @@
     "position": 136,
     "requirement": 71,
     "player": "[MONDÁ] Staixz",
+    "progress": 100
+  },
+  {
+    "demon_id": 583,
+    "demon": "Natural Disaster",
+    "position": 136,
+    "requirement": 71,
+    "player": "ElTitoGuille",
     "progress": 100
   },
   {
@@ -82876,6 +82924,14 @@
     "demon": "The Golden",
     "position": 140,
     "requirement": 72,
+    "player": "Midgo0",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 140,
+    "requirement": 72,
     "player": "[999] Thisisfcp",
     "progress": 94
   },
@@ -83069,6 +83125,14 @@
     "position": 141,
     "requirement": 100,
     "player": "CraZDemonX",
+    "progress": 100
+  },
+  {
+    "demon_id": 743,
+    "demon": "frame reframe",
+    "position": 141,
+    "requirement": 100,
+    "player": "licheniu",
     "progress": 100
   },
   {
@@ -94589,6 +94653,14 @@
     "position": 150,
     "requirement": 70,
     "player": "oxycodine",
+    "progress": 100
+  },
+  {
+    "demon_id": 582,
+    "demon": "Checked Steam",
+    "position": 150,
+    "requirement": 70,
+    "player": "MJDSpeedy",
     "progress": 100
   }
 ]

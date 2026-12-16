@@ -2268,14 +2268,6 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
-    "player": "[QUA] Girg",
-    "progress": 80
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 42,
-    "requirement": 75,
     "player": "[YSTA] ghostball24",
     "progress": 80
   },
@@ -2845,6 +2837,14 @@
     "position": 42,
     "requirement": 75,
     "player": "Xemispicion",
+    "progress": 75
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "[didy] Kenshi_89",
     "progress": 75
   },
   {
