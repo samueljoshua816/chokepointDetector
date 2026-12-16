@@ -1444,15 +1444,15 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "Chiikawa",
-    "progress": 78
+    "player": "[67] KitKat",
+    "progress": 100
   },
   {
     "demon_id": 428,
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "[67] KitKat",
+    "player": "Chiikawa",
     "progress": 78
   },
   {
@@ -4116,6 +4116,14 @@
     "demon": "Acheron",
     "position": 29,
     "requirement": 70,
+    "player": "Draxz",
+    "progress": 100
+  },
+  {
+    "demon_id": 442,
+    "demon": "Acheron",
+    "position": 29,
+    "requirement": 70,
     "player": "[MYS] za1lx",
     "progress": 98
   },
@@ -4125,14 +4133,6 @@
     "position": 29,
     "requirement": 70,
     "player": "[K7] kosh",
-    "progress": 98
-  },
-  {
-    "demon_id": 442,
-    "demon": "Acheron",
-    "position": 29,
-    "requirement": 70,
-    "player": "Draxz",
     "progress": 98
   },
   {
@@ -10676,6 +10676,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "jeroGMD",
+    "progress": 83
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "Frostix",
     "progress": 82
   },
@@ -10725,6 +10733,14 @@
     "position": 42,
     "requirement": 75,
     "player": "[SARK] 1ssky",
+    "progress": 82
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "VowTz",
     "progress": 82
   },
   {
@@ -19868,6 +19884,14 @@
     "demon": "Firework",
     "position": 63,
     "requirement": 71,
+    "player": "[jello] zGabriel",
+    "progress": 100
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 63,
+    "requirement": 71,
     "player": "Zwariowany Wojtek",
     "progress": 97
   },
@@ -23220,6 +23244,14 @@
     "demon": "Calibrate",
     "position": 74,
     "requirement": 63,
+    "player": "[BGDL] soletki",
+    "progress": 100
+  },
+  {
+    "demon_id": 683,
+    "demon": "Calibrate",
+    "position": 74,
+    "requirement": 63,
     "player": "[KAN] Hypa",
     "progress": 94
   },
@@ -23270,14 +23302,6 @@
     "requirement": 63,
     "player": "kyselo_",
     "progress": 65
-  },
-  {
-    "demon_id": 683,
-    "demon": "Calibrate",
-    "position": 74,
-    "requirement": 63,
-    "player": "[BGDL] soletki",
-    "progress": 63
   },
   {
     "demon_id": 464,
@@ -66868,6 +66892,14 @@
     "demon": "Tartarus",
     "position": 129,
     "requirement": 64,
+    "player": "Lorde",
+    "progress": 100
+  },
+  {
+    "demon_id": 250,
+    "demon": "Tartarus",
+    "position": 129,
+    "requirement": 64,
     "player": "F1sss",
     "progress": 100
   },
@@ -75093,6 +75125,14 @@
     "position": 139,
     "requirement": 100,
     "player": "CelestialDivine",
+    "progress": 100
+  },
+  {
+    "demon_id": 710,
+    "demon": "Sanctity",
+    "position": 139,
+    "requirement": 100,
+    "player": "Ager178",
     "progress": 100
   },
   {
@@ -88516,6 +88556,14 @@
     "demon": "Oblivion",
     "position": 142,
     "requirement": 72,
+    "player": "Kristage",
+    "progress": 100
+  },
+  {
+    "demon_id": 425,
+    "demon": "Oblivion",
+    "position": 142,
+    "requirement": 72,
     "player": "CyroxWTF",
     "progress": 100
   },
@@ -88901,6 +88949,14 @@
     "position": 142,
     "requirement": 72,
     "player": "ZtxGMD",
+    "progress": 100
+  },
+  {
+    "demon_id": 425,
+    "demon": "Oblivion",
+    "position": 142,
+    "requirement": 72,
+    "player": "[SEREK] gus",
     "progress": 100
   },
   {
@@ -90964,7 +91020,7 @@
     "demon": "Terminal Rampancy",
     "position": 146,
     "requirement": 73,
-    "player": "Browar",
+    "player": "Ailaide",
     "progress": 100
   },
   {
@@ -94389,6 +94445,14 @@
     "position": 149,
     "requirement": 100,
     "player": "CoJong",
+    "progress": 100
+  },
+  {
+    "demon_id": 665,
+    "demon": "Levigo",
+    "position": 149,
+    "requirement": 100,
+    "player": "vjwhl",
     "progress": 100
   },
   {

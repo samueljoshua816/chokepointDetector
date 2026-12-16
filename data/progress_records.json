@@ -372,14 +372,6 @@
     "demon": "Silent clubstep",
     "position": 20,
     "requirement": 63,
-    "player": "[67] KitKat",
-    "progress": 78
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 20,
-    "requirement": 63,
     "player": "[BLOOM] zThund3r",
     "progress": 76
   },
@@ -765,14 +757,6 @@
     "position": 29,
     "requirement": 70,
     "player": "[K7] kosh",
-    "progress": 98
-  },
-  {
-    "demon_id": 442,
-    "demon": "Acheron",
-    "position": 29,
-    "requirement": 70,
-    "player": "Draxz",
     "progress": 98
   },
   {
@@ -1988,6 +1972,14 @@
     "demon": "Slaughterhouse",
     "position": 42,
     "requirement": 75,
+    "player": "jeroGMD",
+    "progress": 83
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
     "player": "Frostix",
     "progress": 82
   },
@@ -2037,6 +2029,14 @@
     "position": 42,
     "requirement": 75,
     "player": "[SARK] 1ssky",
+    "progress": 82
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 42,
+    "requirement": 75,
+    "player": "VowTz",
     "progress": 82
   },
   {
@@ -4174,14 +4174,6 @@
     "requirement": 63,
     "player": "kyselo_",
     "progress": 65
-  },
-  {
-    "demon_id": 683,
-    "demon": "Calibrate",
-    "position": 74,
-    "requirement": 63,
-    "player": "[BGDL] soletki",
-    "progress": 63
   },
   {
     "demon_id": 464,
