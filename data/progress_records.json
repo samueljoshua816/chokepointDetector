@@ -604,14 +604,6 @@
     "demon": "Ultra Paracosm",
     "position": 23,
     "requirement": 37,
-    "player": "Whiteoff",
-    "progress": 40
-  },
-  {
-    "demon_id": 704,
-    "demon": "Ultra Paracosm",
-    "position": 23,
-    "requirement": 37,
     "player": "[GTS] Gamingbyte",
     "progress": 39
   },
@@ -1580,6 +1572,14 @@
     "demon": "Slaughterhouse",
     "position": 43,
     "requirement": 75,
+    "player": "[didy] vsce",
+    "progress": 94
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 43,
+    "requirement": 75,
     "player": "[BLKHL] CruxxGMD",
     "progress": 93
   },
@@ -2220,6 +2220,14 @@
     "demon": "Slaughterhouse",
     "position": 43,
     "requirement": 75,
+    "player": "Meta",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 43,
+    "requirement": 75,
     "player": "ItzQueney",
     "progress": 80
   },
@@ -2317,6 +2325,14 @@
     "position": 43,
     "requirement": 75,
     "player": "FossilGD",
+    "progress": 80
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 43,
+    "requirement": 75,
+    "player": "Notaeg",
     "progress": 80
   },
   {
@@ -2996,6 +3012,14 @@
     "demon": "KOCMOC",
     "position": 45,
     "requirement": 73,
+    "player": "[MOTO] Fluxz",
+    "progress": 81
+  },
+  {
+    "demon_id": 501,
+    "demon": "KOCMOC",
+    "position": 45,
+    "requirement": 73,
     "player": "[didy] taro",
     "progress": 80
   },
@@ -3182,6 +3206,14 @@
     "requirement": 62,
     "player": "slusset",
     "progress": 83
+  },
+  {
+    "demon_id": 677,
+    "demon": "zorin",
+    "position": 48,
+    "requirement": 62,
+    "player": "w5678rr",
+    "progress": 70
   },
   {
     "demon_id": 708,
@@ -4196,14 +4228,6 @@
     "demon": "poocubed",
     "position": 77,
     "requirement": 66,
-    "player": "DQATARJ",
-    "progress": 98
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 77,
-    "requirement": 66,
     "player": "Crazydash17",
     "progress": 98
   },
@@ -4269,6 +4293,14 @@
     "position": 77,
     "requirement": 66,
     "player": "Krystalline",
+    "progress": 88
+  },
+  {
+    "demon_id": 464,
+    "demon": "poocubed",
+    "position": 77,
+    "requirement": 66,
+    "player": "liono",
     "progress": 88
   },
   {
@@ -4438,14 +4470,6 @@
     "requirement": 66,
     "player": "Glowclear",
     "progress": 74
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 77,
-    "requirement": 66,
-    "player": "liono",
-    "progress": 72
   },
   {
     "demon_id": 464,
