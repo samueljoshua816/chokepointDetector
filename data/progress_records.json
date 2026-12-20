@@ -128,14 +128,6 @@
     "progress": 74
   },
   {
-    "demon_id": 702,
-    "demon": "Green Bullet",
-    "position": 8,
-    "requirement": 68,
-    "player": "[HERVE] Cryostazz",
-    "progress": 86
-  },
-  {
     "demon_id": 671,
     "demon": "ORBIT",
     "position": 9,
@@ -764,14 +756,6 @@
     "demon": "FOREST OF SPIKES",
     "position": 29,
     "requirement": 66,
-    "player": "Bennu",
-    "progress": 79
-  },
-  {
-    "demon_id": 715,
-    "demon": "FOREST OF SPIKES",
-    "position": 29,
-    "requirement": 66,
     "player": "Cewz",
     "progress": 72
   },
@@ -1260,6 +1244,14 @@
     "demon": "Abyss of Darkness",
     "position": 34,
     "requirement": 75,
+    "player": "Muffy450",
+    "progress": 80
+  },
+  {
+    "demon_id": 413,
+    "demon": "Abyss of Darkness",
+    "position": 34,
+    "requirement": 75,
     "player": "JudeRB",
     "progress": 78
   },
@@ -1549,6 +1541,14 @@
     "position": 43,
     "requirement": 75,
     "player": "Slaylarius",
+    "progress": 95
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 43,
+    "requirement": 75,
+    "player": "agar33",
     "progress": 95
   },
   {
@@ -1884,6 +1884,14 @@
     "demon": "Slaughterhouse",
     "position": 43,
     "requirement": 75,
+    "player": "[LZJ] Llantero",
+    "progress": 86
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 43,
+    "requirement": 75,
     "player": "[SGD] CookieIsMine",
     "progress": 84
   },
@@ -2124,14 +2132,6 @@
     "demon": "Slaughterhouse",
     "position": 43,
     "requirement": 75,
-    "player": "[LZJ] Llantero",
-    "progress": 81
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 43,
-    "requirement": 75,
     "player": "Ashernaut",
     "progress": 81
   },
@@ -2301,14 +2301,6 @@
     "position": 43,
     "requirement": 75,
     "player": "Spoony",
-    "progress": 80
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 43,
-    "requirement": 75,
-    "player": "[YOK] dennisgd",
     "progress": 80
   },
   {
@@ -3836,6 +3828,14 @@
     "demon": "Firework",
     "position": 64,
     "requirement": 71,
+    "player": "krodite",
+    "progress": 81
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 64,
+    "requirement": 71,
     "player": "bleoodziger",
     "progress": 80
   },
@@ -4285,14 +4285,6 @@
     "position": 77,
     "requirement": 66,
     "player": "[FOWL] Erantic",
-    "progress": 88
-  },
-  {
-    "demon_id": 464,
-    "demon": "poocubed",
-    "position": 77,
-    "requirement": 66,
-    "player": "Krystalline",
     "progress": 88
   },
   {
@@ -5308,6 +5300,14 @@
     "demon": "Sevvend Clubstep",
     "position": 90,
     "requirement": 66,
+    "player": "styxx",
+    "progress": 68
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 90,
+    "requirement": 66,
     "player": "samantha",
     "progress": 67
   },
@@ -5325,6 +5325,14 @@
     "position": 90,
     "requirement": 66,
     "player": "hqze",
+    "progress": 67
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 90,
+    "requirement": 66,
+    "player": "AVRG",
     "progress": 67
   },
   {
@@ -7205,14 +7213,6 @@
     "position": 132,
     "requirement": 64,
     "player": "Mertex",
-    "progress": 67
-  },
-  {
-    "demon_id": 250,
-    "demon": "Tartarus",
-    "position": 132,
-    "requirement": 64,
-    "player": "LFranquii",
     "progress": 67
   },
   {
