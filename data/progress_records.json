@@ -84,6 +84,14 @@
     "demon": "Tidal Wave",
     "position": 7,
     "requirement": 72,
+    "player": "FornaxGD",
+    "progress": 84
+  },
+  {
+    "demon_id": 562,
+    "demon": "Tidal Wave",
+    "position": 7,
+    "requirement": 72,
     "player": "Icanplayz",
     "progress": 83
   },
@@ -109,14 +117,6 @@
     "position": 7,
     "requirement": 72,
     "player": "XBelugaX",
-    "progress": 77
-  },
-  {
-    "demon_id": 562,
-    "demon": "Tidal Wave",
-    "position": 7,
-    "requirement": 72,
-    "player": "FornaxGD",
     "progress": 77
   },
   {
@@ -444,6 +444,14 @@
     "demon": "Silent clubstep",
     "position": 22,
     "requirement": 63,
+    "player": "slkgng",
+    "progress": 67
+  },
+  {
+    "demon_id": 428,
+    "demon": "Silent clubstep",
+    "position": 22,
+    "requirement": 63,
     "player": "Strylon",
     "progress": 66
   },
@@ -564,6 +572,14 @@
     "demon": "Ultra Paracosm",
     "position": 24,
     "requirement": 37,
+    "player": "[Void] MB",
+    "progress": 49
+  },
+  {
+    "demon_id": 704,
+    "demon": "Ultra Paracosm",
+    "position": 24,
+    "requirement": 37,
     "player": "[MAOR] Beto",
     "progress": 43
   },
@@ -582,14 +598,6 @@
     "requirement": 37,
     "player": "Oriax",
     "progress": 41
-  },
-  {
-    "demon_id": 704,
-    "demon": "Ultra Paracosm",
-    "position": 24,
-    "requirement": 37,
-    "player": "[Void] MB",
-    "progress": 40
   },
   {
     "demon_id": 704,
@@ -805,6 +813,14 @@
     "position": 31,
     "requirement": 70,
     "player": "Gopn",
+    "progress": 94
+  },
+  {
+    "demon_id": 442,
+    "demon": "Acheron",
+    "position": 31,
+    "requirement": 70,
+    "player": "Zeyker",
     "progress": 94
   },
   {
@@ -1644,6 +1660,14 @@
     "demon": "Slaughterhouse",
     "position": 44,
     "requirement": 75,
+    "player": "c4elan",
+    "progress": 93
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
     "player": "dizbro",
     "progress": 92
   },
@@ -2028,14 +2052,6 @@
     "demon": "Slaughterhouse",
     "position": 44,
     "requirement": 75,
-    "player": "c4elan",
-    "progress": 82
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 44,
-    "requirement": 75,
     "player": "[claXX] speedwr",
     "progress": 82
   },
@@ -2172,14 +2188,6 @@
     "demon": "Slaughterhouse",
     "position": 44,
     "requirement": 75,
-    "player": "xpcheese",
-    "progress": 81
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 44,
-    "requirement": 75,
     "player": "Kepta",
     "progress": 81
   },
@@ -2197,6 +2205,14 @@
     "position": 44,
     "requirement": 75,
     "player": "MDH",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
+    "player": "smoudertBE",
     "progress": 81
   },
   {
@@ -2389,14 +2405,6 @@
     "position": 44,
     "requirement": 75,
     "player": "sorrysilas",
-    "progress": 79
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 44,
-    "requirement": 75,
-    "player": "sudo",
     "progress": 79
   },
   {
@@ -2677,6 +2685,14 @@
     "position": 44,
     "requirement": 75,
     "player": "[CHEET] Pookowski",
+    "progress": 76
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
+    "player": "TastyLemonCake",
     "progress": 76
   },
   {
@@ -3536,6 +3552,14 @@
     "progress": 68
   },
   {
+    "demon_id": 695,
+    "demon": "Master of Puppets",
+    "position": 58,
+    "requirement": 83,
+    "player": "[BHO] ItzMira",
+    "progress": 94
+  },
+  {
     "demon_id": 737,
     "demon": "Lost in Time 2",
     "position": 59,
@@ -3740,16 +3764,16 @@
     "demon": "Firework",
     "position": 66,
     "requirement": 71,
-    "player": "ioneix",
-    "progress": 87
+    "player": "4coco",
+    "progress": 86
   },
   {
     "demon_id": 379,
     "demon": "Firework",
     "position": 66,
     "requirement": 71,
-    "player": "4coco",
-    "progress": 86
+    "player": "Rezac",
+    "progress": 84
   },
   {
     "demon_id": 379,
