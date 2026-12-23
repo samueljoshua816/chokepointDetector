@@ -796,6 +796,14 @@
     "demon": "Acheron",
     "position": 31,
     "requirement": 70,
+    "player": "Pallo76",
+    "progress": 95
+  },
+  {
+    "demon_id": 442,
+    "demon": "Acheron",
+    "position": 31,
+    "requirement": 70,
     "player": "[AMEN] dellonz",
     "progress": 94
   },
@@ -1037,14 +1045,6 @@
     "position": 31,
     "requirement": 70,
     "player": "[j] wooshify",
-    "progress": 72
-  },
-  {
-    "demon_id": 442,
-    "demon": "Acheron",
-    "position": 31,
-    "requirement": 70,
-    "player": "Pallo76",
     "progress": 72
   },
   {
@@ -1668,6 +1668,14 @@
     "demon": "Slaughterhouse",
     "position": 44,
     "requirement": 75,
+    "player": "strderrr",
+    "progress": 93
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
     "player": "dizbro",
     "progress": 92
   },
@@ -1813,6 +1821,14 @@
     "position": 44,
     "requirement": 75,
     "player": "[KSZ] hibachidefect",
+    "progress": 87
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
+    "player": "johannes568",
     "progress": 87
   },
   {
@@ -2348,6 +2364,14 @@
     "demon": "Slaughterhouse",
     "position": 44,
     "requirement": 75,
+    "player": "Jasku",
+    "progress": 80
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
     "player": "OneAlphaHelix",
     "progress": 79
   },
@@ -2565,6 +2589,14 @@
     "position": 44,
     "requirement": 75,
     "player": "faisxg",
+    "progress": 78
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 44,
+    "requirement": 75,
+    "player": "gmdtwixy",
     "progress": 78
   },
   {
@@ -5277,6 +5309,14 @@
     "position": 92,
     "requirement": 66,
     "player": "GlaTcheX",
+    "progress": 70
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 92,
+    "requirement": 66,
+    "player": "[LCG] Andre0997",
     "progress": 70
   },
   {
