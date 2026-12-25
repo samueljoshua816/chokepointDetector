@@ -980,14 +980,6 @@
     "demon": "Acheron",
     "position": 31,
     "requirement": 70,
-    "player": "Fallen1k",
-    "progress": 73
-  },
-  {
-    "demon_id": 442,
-    "demon": "Acheron",
-    "position": 31,
-    "requirement": 70,
     "player": "[SEREK] Sharpzera",
     "progress": 73
   },
@@ -1326,6 +1318,22 @@
     "requirement": 79,
     "player": "[A1s] Calow",
     "progress": 79
+  },
+  {
+    "demon_id": 758,
+    "demon": "Fiberglass",
+    "position": 37,
+    "requirement": 71,
+    "player": "Jytr",
+    "progress": 81
+  },
+  {
+    "demon_id": 758,
+    "demon": "Fiberglass",
+    "position": 37,
+    "requirement": 71,
+    "player": "Hens",
+    "progress": 72
   },
   {
     "demon_id": 468,
@@ -2269,6 +2277,14 @@
     "position": 46,
     "requirement": 75,
     "player": "[THING] Pup",
+    "progress": 81
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 46,
+    "requirement": 75,
+    "player": "Mirkusss",
     "progress": 81
   },
   {
@@ -3588,7 +3604,23 @@
     "demon": "Sakupen Circles",
     "position": 56,
     "requirement": 69,
+    "player": "n0rmalGD",
+    "progress": 69
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 56,
+    "requirement": 69,
     "player": "[HOLA] agatha",
+    "progress": 69
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 56,
+    "requirement": 69,
+    "player": "veft",
     "progress": 69
   },
   {
@@ -7118,14 +7150,6 @@
     "requirement": 64,
     "player": "[CNDL] ALiveWizard",
     "progress": 77
-  },
-  {
-    "demon_id": 250,
-    "demon": "Tartarus",
-    "position": 136,
-    "requirement": 64,
-    "player": "Raluca",
-    "progress": 75
   },
   {
     "demon_id": 250,
