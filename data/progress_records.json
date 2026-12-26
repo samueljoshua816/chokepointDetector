@@ -372,14 +372,6 @@
     "demon": "Silent clubstep",
     "position": 22,
     "requirement": 63,
-    "player": "Sameh.444",
-    "progress": 76
-  },
-  {
-    "demon_id": 428,
-    "demon": "Silent clubstep",
-    "position": 22,
-    "requirement": 63,
     "player": "parker",
     "progress": 72
   },
@@ -661,6 +653,14 @@
     "position": 25,
     "requirement": 66,
     "player": "[SPQR] brite",
+    "progress": 70
+  },
+  {
+    "demon_id": 613,
+    "demon": "andromeda",
+    "position": 25,
+    "requirement": 66,
+    "player": "(SWEDEN) LOL123",
     "progress": 70
   },
   {
@@ -1480,6 +1480,14 @@
     "progress": 72
   },
   {
+    "demon_id": 468,
+    "demon": "Kyouki",
+    "position": 38,
+    "requirement": 72,
+    "player": "sk1mint",
+    "progress": 72
+  },
+  {
     "demon_id": 528,
     "demon": "The Lightning Rod",
     "position": 42,
@@ -1717,14 +1725,6 @@
     "position": 46,
     "requirement": 75,
     "player": "[ID] surn",
-    "progress": 93
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 46,
-    "requirement": 75,
-    "player": "Chxssy",
     "progress": 93
   },
   {
@@ -2613,6 +2613,14 @@
     "position": 46,
     "requirement": 75,
     "player": "pythrox",
+    "progress": 79
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 46,
+    "requirement": 75,
+    "player": "wReaver",
     "progress": 79
   },
   {
@@ -3828,14 +3836,6 @@
     "demon": "Firework",
     "position": 67,
     "requirement": 71,
-    "player": "oAquix",
-    "progress": 92
-  },
-  {
-    "demon_id": 379,
-    "demon": "Firework",
-    "position": 67,
-    "requirement": 71,
     "player": "ryanbcgd",
     "progress": 89
   },
@@ -4901,6 +4901,14 @@
     "position": 87,
     "requirement": 70,
     "player": "[RIVER] bugubag",
+    "progress": 91
+  },
+  {
+    "demon_id": 496,
+    "demon": "Saul Goodman",
+    "position": 87,
+    "requirement": 70,
+    "player": "[YOK] dennisgd",
     "progress": 91
   },
   {
@@ -6948,14 +6956,6 @@
     "demon": "arcturus",
     "position": 130,
     "requirement": 74,
-    "player": "Masumppa",
-    "progress": 78
-  },
-  {
-    "demon_id": 383,
-    "demon": "arcturus",
-    "position": 130,
-    "requirement": 74,
     "player": "[OG] cbrem",
     "progress": 78
   },
@@ -7406,14 +7406,6 @@
     "requirement": 69,
     "player": "[YAHO] Polar Bear on the Bingak",
     "progress": 90
-  },
-  {
-    "demon_id": 525,
-    "demon": "Delta",
-    "position": 137,
-    "requirement": 69,
-    "player": "[MHC] RedMurder",
-    "progress": 84
   },
   {
     "demon_id": 525,
