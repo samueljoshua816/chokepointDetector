@@ -141,7 +141,7 @@
     "id": 704,
     "name": "Ultra Paracosm",
     "position": 24,
-    "requirement": 37
+    "requirement": 44
   },
   {
     "id": 613,
@@ -297,7 +297,7 @@
     "id": 677,
     "name": "zorin",
     "position": 50,
-    "requirement": 62
+    "requirement": 76
   },
   {
     "id": 708,
