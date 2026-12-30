@@ -709,7 +709,7 @@
     "position": 29,
     "requirement": 67,
     "player": "Bokash",
-    "progress": 77
+    "progress": 80
   },
   {
     "demon_id": 486,
@@ -758,6 +758,14 @@
     "requirement": 70,
     "player": "Miku Mayhem",
     "progress": 97
+  },
+  {
+    "demon_id": 442,
+    "demon": "Acheron",
+    "position": 31,
+    "requirement": 70,
+    "player": "[HERVE] BBQDash",
+    "progress": 95
   },
   {
     "demon_id": 442,
@@ -3214,6 +3222,14 @@
     "requirement": 71,
     "player": "sawyer",
     "progress": 82
+  },
+  {
+    "demon_id": 755,
+    "demon": "Dajski",
+    "position": 53,
+    "requirement": 60,
+    "player": "Detrezo",
+    "progress": 80
   },
   {
     "demon_id": 652,
@@ -6484,7 +6500,7 @@
     "demon": "walter white",
     "position": 109,
     "requirement": 65,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 71
   },
   {
@@ -7412,7 +7428,7 @@
     "demon": "BPATA MPAKA",
     "position": 142,
     "requirement": 71,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 92
   },
   {

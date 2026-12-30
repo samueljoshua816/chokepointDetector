@@ -944,6 +944,14 @@
     "progress": 100
   },
   {
+    "demon_id": 696,
+    "demon": "KILLSTEALER",
+    "position": 20,
+    "requirement": 69,
+    "player": "rediio",
+    "progress": 100
+  },
+  {
     "demon_id": 649,
     "demon": "Subsuming Vortex",
     "position": 21,
@@ -3029,7 +3037,7 @@
     "position": 29,
     "requirement": 67,
     "player": "Bokash",
-    "progress": 77
+    "progress": 80
   },
   {
     "demon_id": 486,
@@ -4284,6 +4292,14 @@
     "demon": "Acheron",
     "position": 31,
     "requirement": 70,
+    "player": "[HERVE] BBQDash",
+    "progress": 95
+  },
+  {
+    "demon_id": 442,
+    "demon": "Acheron",
+    "position": 31,
+    "requirement": 70,
     "player": "[AMEN] dellonz",
     "progress": 94
   },
@@ -5420,7 +5436,7 @@
     "demon": "Abyss of Darkness",
     "position": 35,
     "requirement": 75,
-    "player": "Lfz",
+    "player": "[IKEA] Lfz",
     "progress": 100
   },
   {
@@ -6973,6 +6989,14 @@
     "position": 39,
     "requirement": 72,
     "player": "zGamerdude",
+    "progress": 100
+  },
+  {
+    "demon_id": 468,
+    "demon": "Kyouki",
+    "position": 39,
+    "requirement": 72,
+    "player": "Unlucky2",
     "progress": 100
   },
   {
@@ -14632,6 +14656,14 @@
     "progress": 100
   },
   {
+    "demon_id": 755,
+    "demon": "Dajski",
+    "position": 53,
+    "requirement": 60,
+    "player": "Detrezo",
+    "progress": 80
+  },
+  {
     "demon_id": 652,
     "demon": "CHIL",
     "position": 54,
@@ -15221,6 +15253,14 @@
     "position": 54,
     "requirement": 78,
     "player": "LuckyL4",
+    "progress": 100
+  },
+  {
+    "demon_id": 652,
+    "demon": "CHIL",
+    "position": 54,
+    "requirement": 78,
+    "player": "[j] zizo",
     "progress": 100
   },
   {
@@ -17077,6 +17117,22 @@
     "position": 57,
     "requirement": 69,
     "player": "Laneks",
+    "progress": 100
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 57,
+    "requirement": 69,
+    "player": "Unlucky2",
+    "progress": 100
+  },
+  {
+    "demon_id": 391,
+    "demon": "Sakupen Circles",
+    "position": 57,
+    "requirement": 69,
+    "player": "[PSL] vonic",
     "progress": 100
   },
   {
@@ -20716,6 +20772,14 @@
     "demon": "Firework",
     "position": 68,
     "requirement": 71,
+    "player": "strayW",
+    "progress": 100
+  },
+  {
+    "demon_id": 379,
+    "demon": "Firework",
+    "position": 68,
+    "requirement": 71,
     "player": "Zwariowany Wojtek",
     "progress": 97
   },
@@ -21749,6 +21813,14 @@
     "position": 72,
     "requirement": 64,
     "player": "[RHTE] Phantomm",
+    "progress": 100
+  },
+  {
+    "demon_id": 705,
+    "demon": "NervHell",
+    "position": 72,
+    "requirement": 64,
+    "player": "MortallyChallenged",
     "progress": 100
   },
   {
@@ -24245,6 +24317,14 @@
     "position": 79,
     "requirement": 63,
     "player": "maxyop3",
+    "progress": 100
+  },
+  {
+    "demon_id": 683,
+    "demon": "Calibrate",
+    "position": 79,
+    "requirement": 63,
+    "player": "DLAppleGamez",
     "progress": 100
   },
   {
@@ -47068,7 +47148,7 @@
     "demon": "Belladonna",
     "position": 106,
     "requirement": 70,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 100
   },
   {
@@ -48780,7 +48860,7 @@
     "demon": "walter white",
     "position": 109,
     "requirement": 65,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 71
   },
   {
@@ -53092,7 +53172,7 @@
     "demon": "Climax",
     "position": 119,
     "requirement": 70,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 100
   },
   {
@@ -54404,7 +54484,7 @@
     "demon": "Sinister Silence",
     "position": 121,
     "requirement": 69,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 100
   },
   {
@@ -56636,6 +56716,14 @@
     "demon": "Midnight",
     "position": 125,
     "requirement": 74,
+    "player": "[TR] TheRealCave",
+    "progress": 100
+  },
+  {
+    "demon_id": 549,
+    "demon": "Midnight",
+    "position": 125,
+    "requirement": 74,
     "player": "[MEDAL] hundeguten",
     "progress": 90
   },
@@ -58820,6 +58908,22 @@
     "demon": "arcturus",
     "position": 131,
     "requirement": 74,
+    "player": "ALPOGMD OG",
+    "progress": 100
+  },
+  {
+    "demon_id": 383,
+    "demon": "arcturus",
+    "position": 131,
+    "requirement": 74,
+    "player": "ezvie",
+    "progress": 100
+  },
+  {
+    "demon_id": 383,
+    "demon": "arcturus",
+    "position": 131,
+    "requirement": 74,
     "player": "nSwish",
     "progress": 78
   },
@@ -59228,7 +59332,7 @@
     "demon": "DreamStep",
     "position": 135,
     "requirement": 100,
-    "player": "Lfz",
+    "player": "[IKEA] Lfz",
     "progress": 100
   },
   {
@@ -64364,7 +64468,7 @@
     "demon": "Tartarus",
     "position": 137,
     "requirement": 64,
-    "player": "Lfz",
+    "player": "[IKEA] Lfz",
     "progress": 100
   },
   {
@@ -72052,6 +72156,14 @@
     "demon": "Waterfall",
     "position": 139,
     "requirement": 71,
+    "player": "vyre",
+    "progress": 100
+  },
+  {
+    "demon_id": 595,
+    "demon": "Waterfall",
+    "position": 139,
+    "requirement": 71,
     "player": "Couropsnov",
     "progress": 100
   },
@@ -74924,7 +75036,7 @@
     "demon": "BPATA MPAKA",
     "position": 142,
     "requirement": 71,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 92
   },
   {
@@ -77100,7 +77212,7 @@
     "demon": "Sanctity",
     "position": 147,
     "requirement": 100,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 100
   },
   {
@@ -82148,7 +82260,7 @@
     "demon": "The Golden",
     "position": 148,
     "requirement": 72,
-    "player": "Lfz",
+    "player": "[IKEA] Lfz",
     "progress": 100
   },
   {
@@ -82364,7 +82476,7 @@
     "demon": "The Golden",
     "position": 148,
     "requirement": 72,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 100
   },
   {
@@ -85860,6 +85972,14 @@
     "demon": "The Golden",
     "position": 148,
     "requirement": 72,
+    "player": "[KLK] Withchu",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 148,
+    "requirement": 72,
     "player": "[999] Thisisfcp",
     "progress": 94
   },
@@ -89156,7 +89276,7 @@
     "demon": "Oblivion",
     "position": 150,
     "requirement": 72,
-    "player": "GameMeneer",
+    "player": "nadrissgd",
     "progress": 100
   },
   {
