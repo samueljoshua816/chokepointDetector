@@ -212,14 +212,6 @@
     "demon": "Nullscapes",
     "position": 11,
     "requirement": 68,
-    "player": "Rush",
-    "progress": 77
-  },
-  {
-    "demon_id": 589,
-    "demon": "Nullscapes",
-    "position": 11,
-    "requirement": 68,
     "player": "ralex",
     "progress": 71
   },
@@ -484,7 +476,7 @@
     "demon": "Silent clubstep",
     "position": 22,
     "requirement": 63,
-    "player": "[BUDDY] Ellie",
+    "player": "[IKEA] Ellie",
     "progress": 65
   },
   {
@@ -1196,7 +1188,7 @@
     "demon": "Abyss of Darkness",
     "position": 35,
     "requirement": 75,
-    "player": "Muffy450",
+    "player": "[MAN] Mufferasu",
     "progress": 86
   },
   {
@@ -1270,6 +1262,14 @@
     "requirement": 75,
     "player": "Nino2408",
     "progress": 75
+  },
+  {
+    "demon_id": 520,
+    "demon": "Tunnel of Despair",
+    "position": 37,
+    "requirement": 79,
+    "player": "Fexty",
+    "progress": 93
   },
   {
     "demon_id": 520,
@@ -1636,14 +1636,6 @@
     "demon": "Slaughterhouse",
     "position": 47,
     "requirement": 75,
-    "player": "PigeonEnjoyer",
-    "progress": 94
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 47,
-    "requirement": 75,
     "player": "[didy] vsce",
     "progress": 94
   },
@@ -1813,6 +1805,14 @@
     "position": 47,
     "requirement": 75,
     "player": "Tyreek Bigs",
+    "progress": 90
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 47,
+    "requirement": 75,
+    "player": "[TR] ruxwe",
     "progress": 90
   },
   {
@@ -2045,14 +2045,6 @@
     "position": 47,
     "requirement": 75,
     "player": "hammy",
-    "progress": 84
-  },
-  {
-    "demon_id": 380,
-    "demon": "Slaughterhouse",
-    "position": 47,
-    "requirement": 75,
-    "player": "Whiteoff",
     "progress": 84
   },
   {
@@ -2948,7 +2940,7 @@
     "demon": "Slaughterhouse",
     "position": 47,
     "requirement": 75,
-    "player": "[SCR] Aaaapex",
+    "player": "[STAP] Aaaapex",
     "progress": 75
   },
   {
@@ -3046,14 +3038,6 @@
     "requirement": 73,
     "player": "[SARK] kane",
     "progress": 76
-  },
-  {
-    "demon_id": 501,
-    "demon": "KOCMOC",
-    "position": 48,
-    "requirement": 73,
-    "player": "Urilook7",
-    "progress": 75
   },
   {
     "demon_id": 501,
@@ -4036,7 +4020,7 @@
     "demon": "Apocalyptic Trilogy",
     "position": 70,
     "requirement": 73,
-    "player": "[ASTIL] nov",
+    "player": "[MAN] novowo",
     "progress": 77
   },
   {
@@ -4229,6 +4213,14 @@
     "position": 76,
     "requirement": 72,
     "player": "[HRYZ] Limitless",
+    "progress": 75
+  },
+  {
+    "demon_id": 673,
+    "demon": "NOMAD",
+    "position": 76,
+    "requirement": 72,
+    "player": "Verminity [FOWL]",
     "progress": 75
   },
   {
@@ -4672,9 +4664,17 @@
     "progress": 77
   },
   {
+    "demon_id": 674,
+    "demon": "Stellar Night",
+    "position": 84,
+    "requirement": 78,
+    "player": "LackofBrain",
+    "progress": 79
+  },
+  {
     "demon_id": 558,
     "demon": "Deadlier Clubstep",
-    "position": 84,
+    "position": 85,
     "requirement": 70,
     "player": "[TR] Magmeta",
     "progress": 84
@@ -4682,7 +4682,7 @@
   {
     "demon_id": 558,
     "demon": "Deadlier Clubstep",
-    "position": 84,
+    "position": 85,
     "requirement": 70,
     "player": "[TARIQ] Billzer",
     "progress": 76
@@ -4690,7 +4690,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[SARK] Bamvie",
     "progress": 82
@@ -4698,7 +4698,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "Nahka",
     "progress": 81
@@ -4706,7 +4706,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "ElObs",
     "progress": 72
@@ -4714,7 +4714,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[RF] Matthew",
     "progress": 72
@@ -4722,7 +4722,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[POIKA] nebular",
     "progress": 71
@@ -4730,7 +4730,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[OG B] kropka",
     "progress": 71
@@ -4738,7 +4738,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "LuminePoke",
     "progress": 71
@@ -4746,7 +4746,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[103] realdanish",
     "progress": 69
@@ -4754,7 +4754,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[ZOBRO] Doubley123",
     "progress": 68
@@ -4762,7 +4762,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "[FLEUR] DraxitIII",
     "progress": 66
@@ -4770,7 +4770,7 @@
   {
     "demon_id": 427,
     "demon": "The Hallucination",
-    "position": 85,
+    "position": 86,
     "requirement": 66,
     "player": "tiltbro",
     "progress": 66
@@ -4778,7 +4778,7 @@
   {
     "demon_id": 735,
     "demon": "Blooming Blossoms",
-    "position": 86,
+    "position": 87,
     "requirement": 77,
     "player": "funny boy",
     "progress": 78
@@ -4786,7 +4786,7 @@
   {
     "demon_id": 526,
     "demon": "COMBUSTION",
-    "position": 87,
+    "position": 88,
     "requirement": 76,
     "player": "[Hi] usb",
     "progress": 82
@@ -4794,7 +4794,7 @@
   {
     "demon_id": 526,
     "demon": "COMBUSTION",
-    "position": 87,
+    "position": 88,
     "requirement": 76,
     "player": "BarGames",
     "progress": 77
@@ -4802,7 +4802,7 @@
   {
     "demon_id": 526,
     "demon": "COMBUSTION",
-    "position": 87,
+    "position": 88,
     "requirement": 76,
     "player": "Algirdas42",
     "progress": 77
@@ -4810,7 +4810,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[RF] Trixsm",
     "progress": 92
@@ -4818,7 +4818,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[SEREK] gotsmile",
     "progress": 91
@@ -4826,7 +4826,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "Tyreek Bigs",
     "progress": 91
@@ -4834,7 +4834,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[YOK] dennisgd",
     "progress": 91
@@ -4842,7 +4842,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "zbgr",
     "progress": 91
@@ -4850,7 +4850,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "StintlerGD",
     "progress": 89
@@ -4858,7 +4858,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "Raluca",
     "progress": 88
@@ -4866,7 +4866,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "HolloRafa",
     "progress": 88
@@ -4874,7 +4874,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "fungybaws",
     "progress": 88
@@ -4882,7 +4882,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "Layner",
     "progress": 88
@@ -4890,7 +4890,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "verified",
     "progress": 80
@@ -4898,7 +4898,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "Arc",
     "progress": 79
@@ -4906,7 +4906,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[HOLA] Wity",
     "progress": 75
@@ -4914,7 +4914,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[FOWL] Erantic",
     "progress": 74
@@ -4922,7 +4922,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "ThethetheJ",
     "progress": 74
@@ -4930,7 +4930,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "AleezCourtz",
     "progress": 73
@@ -4938,7 +4938,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "FlookzGD",
     "progress": 73
@@ -4946,7 +4946,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "Jytr",
     "progress": 73
@@ -4954,7 +4954,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[SEREK] gus",
     "progress": 71
@@ -4962,7 +4962,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[OBCD] Oblivionus",
     "progress": 71
@@ -4970,7 +4970,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "proxo",
     "progress": 71
@@ -4978,7 +4978,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "Gd Waffled",
     "progress": 71
@@ -4986,7 +4986,7 @@
   {
     "demon_id": 496,
     "demon": "Saul Goodman",
-    "position": 88,
+    "position": 89,
     "requirement": 70,
     "player": "[DOUD] DeadlockRC",
     "progress": 70
@@ -4994,7 +4994,7 @@
   {
     "demon_id": 684,
     "demon": "BRITNEY NO SCLEARS",
-    "position": 90,
+    "position": 91,
     "requirement": 76,
     "player": "kriperr",
     "progress": 91
@@ -5002,7 +5002,7 @@
   {
     "demon_id": 684,
     "demon": "BRITNEY NO SCLEARS",
-    "position": 90,
+    "position": 91,
     "requirement": 76,
     "player": "Wheflie",
     "progress": 88
@@ -5010,18 +5010,10 @@
   {
     "demon_id": 684,
     "demon": "BRITNEY NO SCLEARS",
-    "position": 90,
+    "position": 91,
     "requirement": 76,
     "player": "zbgr",
     "progress": 86
-  },
-  {
-    "demon_id": 674,
-    "demon": "Stellar Night",
-    "position": 91,
-    "requirement": 78,
-    "player": "LackofBrain",
-    "progress": 79
   },
   {
     "demon_id": 615,
@@ -6101,14 +6093,6 @@
     "position": 103,
     "requirement": 64,
     "player": "CroatiaLover",
-    "progress": 79
-  },
-  {
-    "demon_id": 467,
-    "demon": "LIMBO",
-    "position": 103,
-    "requirement": 64,
-    "player": "Kinetic166",
     "progress": 79
   },
   {
