@@ -3212,7 +3212,7 @@
     "demon": "Acheron",
     "position": 31,
     "requirement": 70,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -8812,7 +8812,7 @@
     "demon": "Slaughterhouse",
     "position": 47,
     "requirement": 75,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -12572,7 +12572,7 @@
     "demon": "KOCMOC",
     "position": 48,
     "requirement": 73,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -15308,7 +15308,7 @@
     "demon": "CHIL",
     "position": 54,
     "requirement": 78,
-    "player": "SirAlekReal",
+    "player": "DajPonczka",
     "progress": 85
   },
   {
@@ -15884,7 +15884,7 @@
     "demon": "Sakupen Circles",
     "position": 57,
     "requirement": 69,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -24644,7 +24644,7 @@
     "demon": "poocubed",
     "position": 81,
     "requirement": 66,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -27180,7 +27180,7 @@
     "demon": "MINUSdry",
     "position": 83,
     "requirement": 75,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -31404,7 +31404,7 @@
     "demon": "Saul Goodman",
     "position": 89,
     "requirement": 70,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -32964,7 +32964,7 @@
     "demon": "Saul Goodman",
     "position": 89,
     "requirement": 70,
-    "player": "[SEREK] gus",
+    "player": "[MOTO] gus",
     "progress": 71
   },
   {
@@ -35732,6 +35732,14 @@
     "demon": "Sevvend Clubstep",
     "position": 94,
     "requirement": 66,
+    "player": "styxx",
+    "progress": 100
+  },
+  {
+    "demon_id": 630,
+    "demon": "Sevvend Clubstep",
+    "position": 94,
+    "requirement": 66,
     "player": "[j] Chaos",
     "progress": 89
   },
@@ -36013,14 +36021,6 @@
     "position": 94,
     "requirement": 66,
     "player": "[RHTE] TheFireInside",
-    "progress": 68
-  },
-  {
-    "demon_id": 630,
-    "demon": "Sevvend Clubstep",
-    "position": 94,
-    "requirement": 66,
-    "player": "styxx",
     "progress": 68
   },
   {
@@ -58708,7 +58708,7 @@
     "demon": "arcturus",
     "position": 131,
     "requirement": 74,
-    "player": "[RR] ShadowMyth",
+    "player": "[TR] ShadowMyth",
     "progress": 100
   },
   {
@@ -63668,7 +63668,7 @@
     "demon": "Tartarus",
     "position": 137,
     "requirement": 64,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -66348,7 +66348,7 @@
     "demon": "Tartarus",
     "position": 137,
     "requirement": 64,
-    "player": "[RR] ShadowMyth",
+    "player": "[TR] ShadowMyth",
     "progress": 100
   },
   {
@@ -68452,7 +68452,7 @@
     "demon": "Tartarus",
     "position": 137,
     "requirement": 64,
-    "player": "OvO",
+    "player": "UwU",
     "progress": 100
   },
   {
@@ -73093,6 +73093,14 @@
     "position": 140,
     "requirement": 70,
     "player": "[24hs] StarXV",
+    "progress": 100
+  },
+  {
+    "demon_id": 555,
+    "demon": "Jigsaw",
+    "position": 140,
+    "requirement": 70,
+    "player": "[TR] GDSpar",
     "progress": 100
   },
   {
@@ -79188,7 +79196,7 @@
     "demon": "The Golden",
     "position": 148,
     "requirement": 72,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -80620,7 +80628,7 @@
     "demon": "The Golden",
     "position": 148,
     "requirement": 72,
-    "player": "[RR] ShadowMyth",
+    "player": "[TR] ShadowMyth",
     "progress": 100
   },
   {
@@ -86148,6 +86156,14 @@
     "demon": "The Golden",
     "position": 148,
     "requirement": 72,
+    "player": "EmilsDream",
+    "progress": 100
+  },
+  {
+    "demon_id": 274,
+    "demon": "The Golden",
+    "position": 148,
+    "requirement": 72,
     "player": "[KLK] Withchu",
     "progress": 100
   },
@@ -88628,7 +88644,7 @@
     "demon": "Oblivion",
     "position": 150,
     "requirement": 72,
-    "player": "[SOS] Mikhail Krotov",
+    "player": "microforest",
     "progress": 100
   },
   {
@@ -89996,7 +90012,7 @@
     "demon": "Oblivion",
     "position": 150,
     "requirement": 72,
-    "player": "[RR] ShadowMyth",
+    "player": "[TR] ShadowMyth",
     "progress": 100
   },
   {
@@ -92164,7 +92180,7 @@
     "demon": "Oblivion",
     "position": 150,
     "requirement": 72,
-    "player": "[SEREK] gus",
+    "player": "[MOTO] gus",
     "progress": 100
   },
   {
@@ -92365,6 +92381,14 @@
     "position": 150,
     "requirement": 72,
     "player": "[TSC] AldoIsCool",
+    "progress": 100
+  },
+  {
+    "demon_id": 425,
+    "demon": "Oblivion",
+    "position": 150,
+    "requirement": 72,
+    "player": "[j] Vessel",
     "progress": 100
   },
   {

@@ -3244,7 +3244,7 @@
     "demon": "CHIL",
     "position": 54,
     "requirement": 78,
-    "player": "SirAlekReal",
+    "player": "DajPonczka",
     "progress": 85
   },
   {
@@ -4956,7 +4956,7 @@
     "demon": "Saul Goodman",
     "position": 89,
     "requirement": 70,
-    "player": "[SEREK] gus",
+    "player": "[MOTO] gus",
     "progress": 71
   },
   {
@@ -5373,14 +5373,6 @@
     "position": 94,
     "requirement": 66,
     "player": "[RHTE] TheFireInside",
-    "progress": 68
-  },
-  {
-    "demon_id": 630,
-    "demon": "Sevvend Clubstep",
-    "position": 94,
-    "requirement": 66,
-    "player": "styxx",
     "progress": 68
   },
   {
