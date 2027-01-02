@@ -1708,6 +1708,14 @@
     "demon": "Slaughterhouse",
     "position": 48,
     "requirement": 75,
+    "player": "LaF9769",
+    "progress": 93
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 48,
+    "requirement": 75,
     "player": "Noxureta",
     "progress": 93
   },
@@ -1781,6 +1789,14 @@
     "position": 48,
     "requirement": 75,
     "player": "z1oki",
+    "progress": 92
+  },
+  {
+    "demon_id": 380,
+    "demon": "Slaughterhouse",
+    "position": 48,
+    "requirement": 75,
+    "player": "Elite",
     "progress": 92
   },
   {
@@ -3004,14 +3020,6 @@
     "demon": "KOCMOC",
     "position": 49,
     "requirement": 73,
-    "player": "Liamkn08",
-    "progress": 82
-  },
-  {
-    "demon_id": 501,
-    "demon": "KOCMOC",
-    "position": 49,
-    "requirement": 73,
     "player": "CZOPIKS",
     "progress": 82
   },
@@ -3892,14 +3900,6 @@
     "demon": "Firework",
     "position": 69,
     "requirement": 71,
-    "player": "[QUA] LuciidGD",
-    "progress": 79
-  },
-  {
-    "demon_id": 379,
-    "demon": "Firework",
-    "position": 69,
-    "requirement": 71,
     "player": "[Ñ] Ploffy",
     "progress": 76
   },
@@ -4045,14 +4045,6 @@
     "position": 73,
     "requirement": 64,
     "player": "ExiliuS",
-    "progress": 81
-  },
-  {
-    "demon_id": 705,
-    "demon": "NervHell",
-    "position": 73,
-    "requirement": 64,
-    "player": "[CORN] tober",
     "progress": 81
   },
   {
@@ -5693,14 +5685,6 @@
     "position": 100,
     "requirement": 67,
     "player": "[STACK] Cyzyex",
-    "progress": 72
-  },
-  {
-    "demon_id": 610,
-    "demon": "The Plunge",
-    "position": 100,
-    "requirement": 67,
-    "player": "ian",
     "progress": 72
   },
   {
